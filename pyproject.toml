@@ -7,3 +7,5 @@ name = "tg-account-risk"
 version = "0.1.0"
 description = "Feasibility study: can pool telemetry predict Telegram account degradation?"
 readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
