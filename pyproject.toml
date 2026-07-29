@@ -4,3 +4,6 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "tg-account-risk"
+version = "0.1.0"
+description = "Feasibility study: can pool telemetry predict Telegram account degradation?"
+readme = "README.md"
