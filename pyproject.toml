@@ -16,3 +16,6 @@ dependencies = [
     "pyarrow>=14",
 ]
 
+[project.optional-dependencies]
+dev = ["pytest>=7.4"]
+
