@@ -2,3 +2,6 @@
 
 The transition matrix and score distributions come from a real pool of 155
 accounts sampled every five minutes for 40 days. Simulating lets us check the
+pipeline against labels we control before pointing it at real telemetry, where
+degradation events are rare enough that one lucky split can look like a working
+model.
