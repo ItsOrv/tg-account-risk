@@ -5,3 +5,5 @@ accounts sampled every five minutes for 40 days. Simulating lets us check the
 pipeline against labels we control before pointing it at real telemetry, where
 degradation events are rare enough that one lucky split can look like a working
 model.
+
+Degradations are rare (about 9 cautious->restricted transitions per million
