@@ -7,3 +7,5 @@ degradation events are rare enough that one lucky split can look like a working
 model.
 
 Degradations are rare (about 9 cautious->restricted transitions per million
+samples), so the chain is advanced by sampling how long an account stays in a
+state rather than by stepping through every sample and almost always staying
