@@ -12,3 +12,5 @@ state rather than by stepping through every sample and almost always staying
 put. Same distribution, and it does not cost 20 million iterations.
 """
 from __future__ import annotations
+
+from dataclasses import dataclass, field
