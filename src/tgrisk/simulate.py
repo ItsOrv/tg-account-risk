@@ -19,3 +19,5 @@ import numpy as np
 import pandas as pd
 
 TRUST_LEVELS = ("trusted", "cautious", "restricted", "cooldown")
+HEALTHY_LEVELS = ("trusted", "cautious")
+DEGRADED_LEVELS = ("restricted", "cooldown")
