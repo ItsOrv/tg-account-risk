@@ -21,3 +21,6 @@ import pandas as pd
 TRUST_LEVELS = ("trusted", "cautious", "restricted", "cooldown")
 HEALTHY_LEVELS = ("trusted", "cautious")
 DEGRADED_LEVELS = ("restricted", "cooldown")
+
+# Observed transition counts, pool of 155 accounts over 40 days.
+OBSERVED_TRANSITIONS = {
