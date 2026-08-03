@@ -26,3 +26,5 @@ DEGRADED_LEVELS = ("restricted", "cooldown")
 OBSERVED_TRANSITIONS = {
     ("trusted", "cautious"): 49,
     ("trusted", "restricted"): 1,
+    ("cautious", "trusted"): 109,
+    ("cautious", "restricted"): 9,
