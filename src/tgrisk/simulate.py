@@ -24,3 +24,5 @@ DEGRADED_LEVELS = ("restricted", "cooldown")
 
 # Observed transition counts, pool of 155 accounts over 40 days.
 OBSERVED_TRANSITIONS = {
+    ("trusted", "cautious"): 49,
+    ("trusted", "restricted"): 1,
