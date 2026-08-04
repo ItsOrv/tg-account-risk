@@ -31,3 +31,5 @@ OBSERVED_TRANSITIONS = {
     ("restricted", "cautious"): 10,
     ("restricted", "cooldown"): 7,
     ("cooldown", "restricted"): 6,
+    ("cooldown", "cautious"): 1,
+}
