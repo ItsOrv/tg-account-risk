@@ -35,3 +35,6 @@ OBSERVED_TRANSITIONS = {
 }
 
 # Samples recorded at each level, i.e. how long accounts dwell there.
+SAMPLES_PER_LEVEL = {
+    "trusted": 265_322,
+    "cautious": 1_003_233,
