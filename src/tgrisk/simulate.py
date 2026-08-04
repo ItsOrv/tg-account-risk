@@ -33,3 +33,5 @@ OBSERVED_TRANSITIONS = {
     ("cooldown", "restricted"): 6,
     ("cooldown", "cautious"): 1,
 }
+
+# Samples recorded at each level, i.e. how long accounts dwell there.
