@@ -28,3 +28,6 @@ OBSERVED_TRANSITIONS = {
     ("trusted", "restricted"): 1,
     ("cautious", "trusted"): 109,
     ("cautious", "restricted"): 9,
+    ("restricted", "cautious"): 10,
+    ("restricted", "cooldown"): 7,
+    ("cooldown", "restricted"): 6,
