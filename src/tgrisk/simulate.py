@@ -38,3 +38,5 @@ OBSERVED_TRANSITIONS = {
 SAMPLES_PER_LEVEL = {
     "trusted": 265_322,
     "cautious": 1_003_233,
+    "restricted": 5_644,
+    "cooldown": 430,
