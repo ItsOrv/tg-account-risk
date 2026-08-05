@@ -40,3 +40,5 @@ SAMPLES_PER_LEVEL = {
     "cautious": 1_003_233,
     "restricted": 5_644,
     "cooldown": 430,
+}
+
