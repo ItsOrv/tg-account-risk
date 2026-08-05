@@ -42,3 +42,6 @@ SAMPLES_PER_LEVEL = {
     "cooldown": 430,
 }
 
+# Health score, mean and standard deviation per level.
+SCORE_STATS = {
+    "trusted": (84.76, 3.95),
