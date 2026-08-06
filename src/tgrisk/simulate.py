@@ -50,3 +50,5 @@ SCORE_STATS = {
     "cooldown": (38.76, 0.43),
 }
 
+SOURCE_INTERVAL_MINUTES = 5
+MEAN_FLOOD_STEP = 2.73
