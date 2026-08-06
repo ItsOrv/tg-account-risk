@@ -45,3 +45,5 @@ SAMPLES_PER_LEVEL = {
 # Health score, mean and standard deviation per level.
 SCORE_STATS = {
     "trusted": (84.76, 3.95),
+    "cautious": (70.33, 3.97),
+    "restricted": (46.84, 8.05),
