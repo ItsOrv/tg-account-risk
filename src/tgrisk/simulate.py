@@ -54,3 +54,6 @@ SOURCE_INTERVAL_MINUTES = 5
 MEAN_FLOOD_STEP = 2.73
 
 
+def transition_matrix() -> pd.DataFrame:
+    """Row-stochastic matrix over TRUST_LEVELS, diagonal from dwell time."""
+    size = len(TRUST_LEVELS)
