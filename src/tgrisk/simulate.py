@@ -57,3 +57,5 @@ MEAN_FLOOD_STEP = 2.73
 def transition_matrix() -> pd.DataFrame:
     """Row-stochastic matrix over TRUST_LEVELS, diagonal from dwell time."""
     size = len(TRUST_LEVELS)
+    counts = np.zeros((size, size))
+    index = {level: i for i, level in enumerate(TRUST_LEVELS)}
