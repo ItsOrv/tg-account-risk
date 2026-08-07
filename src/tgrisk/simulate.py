@@ -59,3 +59,5 @@ def transition_matrix() -> pd.DataFrame:
     size = len(TRUST_LEVELS)
     counts = np.zeros((size, size))
     index = {level: i for i, level in enumerate(TRUST_LEVELS)}
+
+    for (source, target), count in OBSERVED_TRANSITIONS.items():
