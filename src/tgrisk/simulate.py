@@ -71,3 +71,5 @@ def transition_matrix() -> pd.DataFrame:
         counts / counts.sum(axis=1, keepdims=True),
         index=list(TRUST_LEVELS),
         columns=list(TRUST_LEVELS),
+    )
+
