@@ -64,3 +64,5 @@ def transition_matrix() -> pd.DataFrame:
         counts[index[source], index[target]] = count
 
     for level, i in index.items():
+        leaving = counts[i].sum()
+        counts[i, i] = max(SAMPLES_PER_LEVEL[level] - leaving, 1.0)
