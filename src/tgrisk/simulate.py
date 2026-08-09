@@ -80,3 +80,6 @@ class SimulationConfig:
     days: int = 40
     sample_interval_minutes: int = 60
     seed: int = 0
+    # Per-account multiplier on the rate of leaving a healthy level, lognormal
+    # so a minority of accounts carry most of the risk. That is what the real
+    # pool looks like: 23 of 155 accounts saw every flood event.
