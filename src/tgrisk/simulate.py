@@ -76,3 +76,5 @@ def transition_matrix() -> pd.DataFrame:
 
 @dataclass
 class SimulationConfig:
+    n_accounts: int = 800
+    days: int = 40
