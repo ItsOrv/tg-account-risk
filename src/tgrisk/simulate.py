@@ -78,3 +78,5 @@ def transition_matrix() -> pd.DataFrame:
 class SimulationConfig:
     n_accounts: int = 800
     days: int = 40
+    sample_interval_minutes: int = 60
+    seed: int = 0
