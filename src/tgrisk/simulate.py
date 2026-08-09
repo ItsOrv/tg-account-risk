@@ -73,3 +73,6 @@ def transition_matrix() -> pd.DataFrame:
         columns=list(TRUST_LEVELS),
     )
 
+
+@dataclass
+class SimulationConfig:
