@@ -85,3 +85,5 @@ class SimulationConfig:
     # pool looks like: 23 of 155 accounts saw every flood event.
     fragility_sigma: float = 0.8
     # Scales every degradation rate. The real pool degrades so rarely that a
+    # study-sized simulation yields single-digit positives; raise this to look
+    # at pipeline behaviour under a heavier regime.
