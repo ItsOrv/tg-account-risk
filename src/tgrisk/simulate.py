@@ -83,3 +83,5 @@ class SimulationConfig:
     # Per-account multiplier on the rate of leaving a healthy level, lognormal
     # so a minority of accounts carry most of the risk. That is what the real
     # pool looks like: 23 of 155 accounts saw every flood event.
+    fragility_sigma: float = 0.8
+    # Scales every degradation rate. The real pool degrades so rarely that a
