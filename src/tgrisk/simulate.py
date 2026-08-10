@@ -87,3 +87,6 @@ class SimulationConfig:
     # Scales every degradation rate. The real pool degrades so rarely that a
     # study-sized simulation yields single-digit positives; raise this to look
     # at pipeline behaviour under a heavier regime.
+    risk_multiplier: float = 1.0
+    transitions: pd.DataFrame = field(default_factory=transition_matrix)
+
