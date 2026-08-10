@@ -90,3 +90,5 @@ class SimulationConfig:
     risk_multiplier: float = 1.0
     transitions: pd.DataFrame = field(default_factory=transition_matrix)
 
+
+def _jump_rates(matrix: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
