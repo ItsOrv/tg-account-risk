@@ -92,3 +92,6 @@ class SimulationConfig:
 
 
 def _jump_rates(matrix: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
+    """Per-sample leave probability and the distribution of where it lands."""
+    leave = 1.0 - np.diag(matrix)
+    destinations = matrix.copy()
