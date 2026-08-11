@@ -97,3 +97,5 @@ def _jump_rates(matrix: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
     destinations = matrix.copy()
     np.fill_diagonal(destinations, 0.0)
     totals = destinations.sum(axis=1, keepdims=True)
+    destinations = np.divide(
+        destinations, totals, out=np.zeros_like(destinations), where=totals > 0
