@@ -102,3 +102,5 @@ def _jump_rates(matrix: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
     )
     return leave, destinations
 
+
+def _walk(rng: np.random.Generator, leave, destinations, fragility, risk, steps, start):
