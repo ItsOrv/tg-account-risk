@@ -106,3 +106,6 @@ def _jump_rates(matrix: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
 def _walk(rng: np.random.Generator, leave, destinations, fragility, risk, steps, start):
     """Sequence of (level, duration) covering `steps` samples."""
     healthy = {TRUST_LEVELS.index(level) for level in HEALTHY_LEVELS}
+    level = start
+    elapsed = 0
+    segments = []
