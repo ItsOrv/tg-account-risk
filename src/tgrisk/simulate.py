@@ -109,3 +109,5 @@ def _walk(rng: np.random.Generator, leave, destinations, fragility, risk, steps,
     level = start
     elapsed = 0
     segments = []
+
+    while elapsed < steps:
