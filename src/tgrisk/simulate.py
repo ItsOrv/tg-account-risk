@@ -116,3 +116,5 @@ def _walk(rng: np.random.Generator, leave, destinations, fragility, risk, steps,
             rate = min(rate * fragility * risk, 1.0)
 
         if rate <= 0:
+            segments.append((level, steps - elapsed))
+            break
