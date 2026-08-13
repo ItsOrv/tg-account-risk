@@ -113,3 +113,6 @@ def _walk(rng: np.random.Generator, leave, destinations, fragility, risk, steps,
     while elapsed < steps:
         rate = leave[level]
         if level in healthy:
+            rate = min(rate * fragility * risk, 1.0)
+
+        if rate <= 0:
