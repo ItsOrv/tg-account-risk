@@ -123,3 +123,5 @@ def _walk(rng: np.random.Generator, leave, destinations, fragility, risk, steps,
         duration = int(rng.geometric(rate))
         duration = min(duration, steps - elapsed)
         segments.append((level, duration))
+        elapsed += duration
+        level = int(rng.choice(len(TRUST_LEVELS), p=destinations[level]))
