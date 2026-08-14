@@ -121,3 +121,5 @@ def _walk(rng: np.random.Generator, leave, destinations, fragility, risk, steps,
 
         # Geometric holding time: how many samples until the chain moves.
         duration = int(rng.geometric(rate))
+        duration = min(duration, steps - elapsed)
+        segments.append((level, duration))
