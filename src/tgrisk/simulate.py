@@ -128,3 +128,5 @@ def _walk(rng: np.random.Generator, leave, destinations, fragility, risk, steps,
 
     return segments
 
+
+def simulate(config: SimulationConfig | None = None) -> pd.DataFrame:
