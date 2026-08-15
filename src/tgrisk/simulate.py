@@ -130,3 +130,5 @@ def _walk(rng: np.random.Generator, leave, destinations, fragility, risk, steps,
 
 
 def simulate(config: SimulationConfig | None = None) -> pd.DataFrame:
+    """One row per account per sample: trust level, health score, flood counter."""
+    config = config or SimulationConfig()
