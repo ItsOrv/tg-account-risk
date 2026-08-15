@@ -135,3 +135,5 @@ def simulate(config: SimulationConfig | None = None) -> pd.DataFrame:
     rng = np.random.default_rng(config.seed)
 
     per_sample = config.sample_interval_minutes / SOURCE_INTERVAL_MINUTES
+    matrix = config.transitions.to_numpy()
+    leave, destinations = _jump_rates(matrix)
