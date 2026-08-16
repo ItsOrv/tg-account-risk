@@ -137,3 +137,6 @@ def simulate(config: SimulationConfig | None = None) -> pd.DataFrame:
     per_sample = config.sample_interval_minutes / SOURCE_INTERVAL_MINUTES
     matrix = config.transitions.to_numpy()
     leave, destinations = _jump_rates(matrix)
+    # Rates were measured at five-minute resolution; rescale to the output grid.
+    leave = np.clip(leave * per_sample, 0.0, 1.0)
+
