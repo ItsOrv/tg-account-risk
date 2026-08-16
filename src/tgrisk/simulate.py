@@ -140,3 +140,5 @@ def simulate(config: SimulationConfig | None = None) -> pd.DataFrame:
     # Rates were measured at five-minute resolution; rescale to the output grid.
     leave = np.clip(leave * per_sample, 0.0, 1.0)
 
+    steps = int(config.days * 24 * 60 / config.sample_interval_minutes)
+    fragility = rng.lognormal(0.0, config.fragility_sigma, size=config.n_accounts)
