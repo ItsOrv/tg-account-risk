@@ -142,3 +142,5 @@ def simulate(config: SimulationConfig | None = None) -> pd.DataFrame:
 
     steps = int(config.days * 24 * 60 / config.sample_interval_minutes)
     fragility = rng.lognormal(0.0, config.fragility_sigma, size=config.n_accounts)
+    healthy_codes = [TRUST_LEVELS.index(level) for level in HEALTHY_LEVELS]
+    degraded_codes = {TRUST_LEVELS.index(level) for level in DEGRADED_LEVELS}
