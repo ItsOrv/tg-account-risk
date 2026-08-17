@@ -149,3 +149,5 @@ def simulate(config: SimulationConfig | None = None) -> pd.DataFrame:
         np.arange(steps) * config.sample_interval_minutes, unit="m"
     )
     means = np.array([SCORE_STATS[level][0] for level in TRUST_LEVELS])
+    deviations = np.array([SCORE_STATS[level][1] for level in TRUST_LEVELS])
+
