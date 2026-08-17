@@ -147,3 +147,5 @@ def simulate(config: SimulationConfig | None = None) -> pd.DataFrame:
 
     timestamps = pd.Timestamp("2026-06-16", tz="UTC") + pd.to_timedelta(
         np.arange(steps) * config.sample_interval_minutes, unit="m"
+    )
+    means = np.array([SCORE_STATS[level][0] for level in TRUST_LEVELS])
