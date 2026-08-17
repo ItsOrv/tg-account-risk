@@ -151,3 +151,6 @@ def simulate(config: SimulationConfig | None = None) -> pd.DataFrame:
     means = np.array([SCORE_STATS[level][0] for level in TRUST_LEVELS])
     deviations = np.array([SCORE_STATS[level][1] for level in TRUST_LEVELS])
 
+    account_ids = np.repeat(np.arange(config.n_accounts), steps)
+    codes = np.empty(config.n_accounts * steps, dtype=np.int8)
+    floods = np.empty(config.n_accounts * steps, dtype=np.int32)
