@@ -144,3 +144,6 @@ def simulate(config: SimulationConfig | None = None) -> pd.DataFrame:
     fragility = rng.lognormal(0.0, config.fragility_sigma, size=config.n_accounts)
     healthy_codes = [TRUST_LEVELS.index(level) for level in HEALTHY_LEVELS]
     degraded_codes = {TRUST_LEVELS.index(level) for level in DEGRADED_LEVELS}
+
+    timestamps = pd.Timestamp("2026-06-16", tz="UTC") + pd.to_timedelta(
+        np.arange(steps) * config.sample_interval_minutes, unit="m"
