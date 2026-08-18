@@ -156,3 +156,5 @@ def simulate(config: SimulationConfig | None = None) -> pd.DataFrame:
     floods = np.empty(config.n_accounts * steps, dtype=np.int32)
 
     for account in range(config.n_accounts):
+        segments = _walk(
+            rng, leave, destinations,
