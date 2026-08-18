@@ -158,3 +158,6 @@ def simulate(config: SimulationConfig | None = None) -> pd.DataFrame:
     for account in range(config.n_accounts):
         segments = _walk(
             rng, leave, destinations,
+            fragility[account], config.risk_multiplier, steps,
+            start=int(rng.choice(healthy_codes)),
+        )
