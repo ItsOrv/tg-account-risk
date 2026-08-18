@@ -154,3 +154,5 @@ def simulate(config: SimulationConfig | None = None) -> pd.DataFrame:
     account_ids = np.repeat(np.arange(config.n_accounts), steps)
     codes = np.empty(config.n_accounts * steps, dtype=np.int8)
     floods = np.empty(config.n_accounts * steps, dtype=np.int32)
+
+    for account in range(config.n_accounts):
