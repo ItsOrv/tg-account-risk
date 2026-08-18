@@ -161,3 +161,5 @@ def simulate(config: SimulationConfig | None = None) -> pd.DataFrame:
             fragility[account], config.risk_multiplier, steps,
             start=int(rng.choice(healthy_codes)),
         )
+        offset = account * steps
+        cursor = 0
