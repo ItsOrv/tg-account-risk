@@ -170,3 +170,6 @@ def simulate(config: SimulationConfig | None = None) -> pd.DataFrame:
         window = codes[offset: offset + steps]
         degrading = np.isin(window, list(degraded_codes))
         increments = rng.poisson(MEAN_FLOOD_STEP * per_sample * 0.02, size=steps) * degrading
+        floods[offset: offset + steps] = np.cumsum(increments)
+
+    scores = rng.normal(means[codes], deviations[codes]).round().clip(0, 100)
