@@ -163,3 +163,6 @@ def simulate(config: SimulationConfig | None = None) -> pd.DataFrame:
         )
         offset = account * steps
         cursor = 0
+        for level, duration in segments:
+            codes[offset + cursor: offset + cursor + duration] = level
+            cursor += duration
