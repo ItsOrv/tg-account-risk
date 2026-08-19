@@ -166,3 +166,5 @@ def simulate(config: SimulationConfig | None = None) -> pd.DataFrame:
         for level, duration in segments:
             codes[offset + cursor: offset + cursor + duration] = level
             cursor += duration
+
+        window = codes[offset: offset + steps]
