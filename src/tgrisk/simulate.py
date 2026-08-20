@@ -173,3 +173,5 @@ def simulate(config: SimulationConfig | None = None) -> pd.DataFrame:
         floods[offset: offset + steps] = np.cumsum(increments)
 
     scores = rng.normal(means[codes], deviations[codes]).round().clip(0, 100)
+
+    return pd.DataFrame(
