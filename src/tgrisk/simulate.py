@@ -175,3 +175,5 @@ def simulate(config: SimulationConfig | None = None) -> pd.DataFrame:
     scores = rng.normal(means[codes], deviations[codes]).round().clip(0, 100)
 
     return pd.DataFrame(
+        {
+            "account_id": account_ids,
