@@ -177,3 +177,6 @@ def simulate(config: SimulationConfig | None = None) -> pd.DataFrame:
     return pd.DataFrame(
         {
             "account_id": account_ids,
+            "recorded_at": np.tile(timestamps, config.n_accounts),
+            "trust_level": pd.Categorical.from_codes(codes, list(TRUST_LEVELS)),
+            "score": scores,
