@@ -180,3 +180,5 @@ def simulate(config: SimulationConfig | None = None) -> pd.DataFrame:
             "recorded_at": np.tile(timestamps, config.n_accounts),
             "trust_level": pd.Categorical.from_codes(codes, list(TRUST_LEVELS)),
             "score": scores,
+            "flood_count": floods,
+            "fragility": np.repeat(fragility, steps),
