@@ -182,3 +182,5 @@ def simulate(config: SimulationConfig | None = None) -> pd.DataFrame:
             "score": scores,
             "flood_count": floods,
             "fragility": np.repeat(fragility, steps),
+        }
+    )
