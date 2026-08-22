@@ -6,3 +6,5 @@ account is healthy — asking whether a restricted account is about to be
 restricted is not a useful question, and including those rows inflates every
 metric.
 """
+from __future__ import annotations
+
