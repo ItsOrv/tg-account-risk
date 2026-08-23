@@ -20,3 +20,5 @@ TRUST_ORDER = {"cooldown": 0, "restricted": 1, "cautious": 2, "trusted": 3}
 
 @dataclass(frozen=True)
 class WindowSpec:
+    lookback_hours: int = 48
+    horizon_hours: int = 24
