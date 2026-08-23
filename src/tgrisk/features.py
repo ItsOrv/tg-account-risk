@@ -17,3 +17,6 @@ from .simulate import DEGRADED_LEVELS, HEALTHY_LEVELS
 
 TRUST_ORDER = {"cooldown": 0, "restricted": 1, "cautious": 2, "trusted": 3}
 
+
+@dataclass(frozen=True)
+class WindowSpec:
