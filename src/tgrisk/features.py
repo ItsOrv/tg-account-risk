@@ -29,3 +29,6 @@ class WindowSpec:
             if getattr(self, name) <= 0:
                 raise ValueError(f"{name} must be positive")
 
+
+def _samples_per_hour(frame: pd.DataFrame) -> float:
+    times = frame["recorded_at"].to_numpy()
