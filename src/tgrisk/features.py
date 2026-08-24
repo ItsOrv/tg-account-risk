@@ -27,3 +27,5 @@ class WindowSpec:
     def __post_init__(self):
         for name in ("lookback_hours", "horizon_hours", "stride_hours"):
             if getattr(self, name) <= 0:
+                raise ValueError(f"{name} must be positive")
+
