@@ -25,3 +25,5 @@ class WindowSpec:
     stride_hours: int = 6
 
     def __post_init__(self):
+        for name in ("lookback_hours", "horizon_hours", "stride_hours"):
+            if getattr(self, name) <= 0:
