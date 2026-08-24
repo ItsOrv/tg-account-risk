@@ -22,3 +22,6 @@ TRUST_ORDER = {"cooldown": 0, "restricted": 1, "cautious": 2, "trusted": 3}
 class WindowSpec:
     lookback_hours: int = 48
     horizon_hours: int = 24
+    stride_hours: int = 6
+
+    def __post_init__(self):
