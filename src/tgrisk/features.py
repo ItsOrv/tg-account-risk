@@ -39,3 +39,5 @@ def _samples_per_hour(frame: pd.DataFrame) -> float:
         raise ValueError("samples are not strictly ordered in time")
     return 3600.0 / step
 
+
+def _window_features(window: pd.DataFrame) -> dict:
