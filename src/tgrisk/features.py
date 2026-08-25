@@ -32,3 +32,5 @@ class WindowSpec:
 
 def _samples_per_hour(frame: pd.DataFrame) -> float:
     times = frame["recorded_at"].to_numpy()
+    if len(times) < 2:
+        raise ValueError("need at least two samples to infer the sampling rate")
