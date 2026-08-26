@@ -46,3 +46,5 @@ def _window_features(window: pd.DataFrame) -> dict:
     flood = window["flood_count"].to_numpy(dtype=float)
     position = np.arange(len(score), dtype=float)
 
+    # Slope over the window: a falling score is the signal we care about, and
+    # the level alone does not distinguish "always been at 70" from "was 85".
