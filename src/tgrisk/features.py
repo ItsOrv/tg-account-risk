@@ -41,3 +41,5 @@ def _samples_per_hour(frame: pd.DataFrame) -> float:
 
 
 def _window_features(window: pd.DataFrame) -> dict:
+    score = window["score"].to_numpy(dtype=float)
+    trust = window["trust_level"].map(TRUST_ORDER).to_numpy(dtype=float)
