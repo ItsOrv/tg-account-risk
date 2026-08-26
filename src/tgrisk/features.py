@@ -48,3 +48,6 @@ def _window_features(window: pd.DataFrame) -> dict:
 
     # Slope over the window: a falling score is the signal we care about, and
     # the level alone does not distinguish "always been at 70" from "was 85".
+    score_slope = np.polyfit(position, score, 1)[0] if len(score) > 1 else 0.0
+    trust_slope = np.polyfit(position, trust, 1)[0] if len(trust) > 1 else 0.0
+    half = max(len(score) // 2, 1)
