@@ -53,3 +53,5 @@ def _window_features(window: pd.DataFrame) -> dict:
     half = max(len(score) // 2, 1)
 
     return {
+        "score_mean": score.mean(),
+        "score_min": score.min(),
