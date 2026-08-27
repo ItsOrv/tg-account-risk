@@ -51,3 +51,5 @@ def _window_features(window: pd.DataFrame) -> dict:
     score_slope = np.polyfit(position, score, 1)[0] if len(score) > 1 else 0.0
     trust_slope = np.polyfit(position, trust, 1)[0] if len(trust) > 1 else 0.0
     half = max(len(score) // 2, 1)
+
+    return {
