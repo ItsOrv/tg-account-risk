@@ -55,3 +55,6 @@ def _window_features(window: pd.DataFrame) -> dict:
     return {
         "score_mean": score.mean(),
         "score_min": score.min(),
+        "score_std": score.std(),
+        "score_slope": score_slope,
+        "score_last": score[-1],
