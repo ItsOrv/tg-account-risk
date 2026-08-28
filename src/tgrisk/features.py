@@ -65,3 +65,5 @@ def _window_features(window: pd.DataFrame) -> dict:
         "cautious_share": float((trust == TRUST_ORDER["cautious"]).mean()),
         "flood_delta": flood[-1] - flood[0],
         "flood_total": flood[-1],
+    }
+
