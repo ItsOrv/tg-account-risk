@@ -60,3 +60,5 @@ def _window_features(window: pd.DataFrame) -> dict:
         "score_last": score[-1],
         "score_drop": score[:half].mean() - score[half:].mean(),
         "trust_mean": trust.mean(),
+        "trust_min": trust.min(),
+        "trust_slope": trust_slope,
