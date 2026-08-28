@@ -58,3 +58,5 @@ def _window_features(window: pd.DataFrame) -> dict:
         "score_std": score.std(),
         "score_slope": score_slope,
         "score_last": score[-1],
+        "score_drop": score[:half].mean() - score[half:].mean(),
+        "trust_mean": trust.mean(),
