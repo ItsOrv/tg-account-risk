@@ -69,3 +69,6 @@ def _window_features(window: pd.DataFrame) -> dict:
 
 
 def _history_features(levels: np.ndarray, scores: np.ndarray, per_hour: float) -> dict:
+    """Everything known about the account up to the decision point.
+
+    The recent window says how the account is doing now. It turns out that is
