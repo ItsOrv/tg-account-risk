@@ -72,3 +72,5 @@ def _history_features(levels: np.ndarray, scores: np.ndarray, per_hour: float) -
     """Everything known about the account up to the decision point.
 
     The recent window says how the account is doing now. It turns out that is
+    not what predicts a degradation — the chain is close to memoryless, so the
+    last two days look the same whether or not a jump is coming. What separates
