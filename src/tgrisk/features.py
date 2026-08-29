@@ -67,3 +67,5 @@ def _window_features(window: pd.DataFrame) -> dict:
         "flood_total": flood[-1],
     }
 
+
+def _history_features(levels: np.ndarray, scores: np.ndarray, per_hour: float) -> dict:
