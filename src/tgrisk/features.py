@@ -77,3 +77,5 @@ def _history_features(levels: np.ndarray, scores: np.ndarray, per_hour: float) -
     accounts is how restless they have been over their whole life: an account
     that keeps flapping between trusted and cautious leaves a healthy state more
     often, and eventually one of those exits lands somewhere bad.
+    """
+    changes = int((levels[1:] != levels[:-1]).sum()) if len(levels) > 1 else 0
