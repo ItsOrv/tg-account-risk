@@ -81,3 +81,6 @@ def _history_features(levels: np.ndarray, scores: np.ndarray, per_hour: float) -
     changes = int((levels[1:] != levels[:-1]).sum()) if len(levels) > 1 else 0
     hours = max(len(levels) / per_hour, 1.0)
 
+    return {
+        "history_hours": hours,
+        "history_transitions": changes,
