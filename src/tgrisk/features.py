@@ -86,3 +86,5 @@ def _history_features(levels: np.ndarray, scores: np.ndarray, per_hour: float) -
         "history_transitions": changes,
         "history_transition_rate": changes / hours,
         "history_cautious_share": float((levels == "cautious").mean()),
+        "history_score_mean": float(scores.mean()),
+        "history_score_min": float(scores.min()),
