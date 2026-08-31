@@ -91,3 +91,5 @@ def _history_features(levels: np.ndarray, scores: np.ndarray, per_hour: float) -
     }
 
 
+def build_dataset(frame: pd.DataFrame, spec: WindowSpec | None = None) -> pd.DataFrame:
+    """Feature rows with a `degraded_within_horizon` label."""
