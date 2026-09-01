@@ -95,3 +95,6 @@ def build_dataset(frame: pd.DataFrame, spec: WindowSpec | None = None) -> pd.Dat
     """Feature rows with a `degraded_within_horizon` label."""
     spec = spec or WindowSpec()
     frame = frame.sort_values(["account_id", "recorded_at"])
+    per_hour = _samples_per_hour(frame[frame["account_id"] == frame["account_id"].iloc[0]])
+
+    lookback = max(int(round(spec.lookback_hours * per_hour)), 2)
