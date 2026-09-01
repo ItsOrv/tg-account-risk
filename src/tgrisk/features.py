@@ -103,3 +103,5 @@ def build_dataset(frame: pd.DataFrame, spec: WindowSpec | None = None) -> pd.Dat
 
     healthy = set(HEALTHY_LEVELS)
     degraded = set(DEGRADED_LEVELS)
+    rows = []
+
