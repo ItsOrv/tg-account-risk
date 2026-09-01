@@ -98,3 +98,5 @@ def build_dataset(frame: pd.DataFrame, spec: WindowSpec | None = None) -> pd.Dat
     per_hour = _samples_per_hour(frame[frame["account_id"] == frame["account_id"].iloc[0]])
 
     lookback = max(int(round(spec.lookback_hours * per_hour)), 2)
+    horizon = max(int(round(spec.horizon_hours * per_hour)), 1)
+    stride = max(int(round(spec.stride_hours * per_hour)), 1)
