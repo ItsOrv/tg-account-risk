@@ -107,3 +107,6 @@ def build_dataset(frame: pd.DataFrame, spec: WindowSpec | None = None) -> pd.Dat
 
     for account_id, group in frame.groupby("account_id", sort=True):
         levels = group["trust_level"].astype(str).to_numpy()
+        times = group["recorded_at"].to_numpy()
+        total = len(group)
+
