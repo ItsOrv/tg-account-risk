@@ -110,3 +110,5 @@ def build_dataset(frame: pd.DataFrame, spec: WindowSpec | None = None) -> pd.Dat
         times = group["recorded_at"].to_numpy()
         total = len(group)
 
+        for end in range(lookback, total - horizon + 1, stride):
+            window = group.iloc[end - lookback: end]
