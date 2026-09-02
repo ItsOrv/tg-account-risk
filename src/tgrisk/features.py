@@ -105,3 +105,5 @@ def build_dataset(frame: pd.DataFrame, spec: WindowSpec | None = None) -> pd.Dat
     degraded = set(DEGRADED_LEVELS)
     rows = []
 
+    for account_id, group in frame.groupby("account_id", sort=True):
+        levels = group["trust_level"].astype(str).to_numpy()
