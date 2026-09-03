@@ -112,3 +112,5 @@ def build_dataset(frame: pd.DataFrame, spec: WindowSpec | None = None) -> pd.Dat
 
         for end in range(lookback, total - horizon + 1, stride):
             window = group.iloc[end - lookback: end]
+            if not healthy.issuperset(set(levels[end - lookback: end])):
+                continue
