@@ -114,3 +114,6 @@ def build_dataset(frame: pd.DataFrame, spec: WindowSpec | None = None) -> pd.Dat
             window = group.iloc[end - lookback: end]
             if not healthy.issuperset(set(levels[end - lookback: end])):
                 continue
+
+            future = levels[end: end + horizon]
+            features = _window_features(window)
