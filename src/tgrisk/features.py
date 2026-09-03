@@ -117,3 +117,5 @@ def build_dataset(frame: pd.DataFrame, spec: WindowSpec | None = None) -> pd.Dat
 
             future = levels[end: end + horizon]
             features = _window_features(window)
+            # Only data up to the decision point, never the horizon.
+            features.update(_history_features(
