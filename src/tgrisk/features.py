@@ -129,3 +129,5 @@ def build_dataset(frame: pd.DataFrame, spec: WindowSpec | None = None) -> pd.Dat
             rows.append(features)
 
     if not rows:
+        raise ValueError("no windows produced; check lookback/horizon against the series length")
+
