@@ -121,3 +121,6 @@ def build_dataset(frame: pd.DataFrame, spec: WindowSpec | None = None) -> pd.Dat
             features.update(_history_features(
                 levels[:end], group["score"].to_numpy(dtype=float)[:end], per_hour
             ))
+            features.update(
+                account_id=account_id,
+                decision_at=times[end - 1],
