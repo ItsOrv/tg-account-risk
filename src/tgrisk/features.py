@@ -136,3 +136,5 @@ def build_dataset(frame: pd.DataFrame, spec: WindowSpec | None = None) -> pd.Dat
 
 
 WINDOW_FEATURES = [
+    "score_mean", "score_min", "score_std", "score_slope", "score_last",
+    "score_drop", "trust_mean", "trust_min", "trust_slope", "cautious_share",
