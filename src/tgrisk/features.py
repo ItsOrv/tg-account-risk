@@ -131,3 +131,5 @@ def build_dataset(frame: pd.DataFrame, spec: WindowSpec | None = None) -> pd.Dat
     if not rows:
         raise ValueError("no windows produced; check lookback/horizon against the series length")
 
+    dataset = pd.DataFrame(rows)
+    return dataset.sort_values(["decision_at", "account_id"]).reset_index(drop=True)
