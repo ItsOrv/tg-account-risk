@@ -133,3 +133,6 @@ def build_dataset(frame: pd.DataFrame, spec: WindowSpec | None = None) -> pd.Dat
 
     dataset = pd.DataFrame(rows)
     return dataset.sort_values(["decision_at", "account_id"]).reset_index(drop=True)
+
+
+WINDOW_FEATURES = [
