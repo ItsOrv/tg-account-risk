@@ -140,3 +140,6 @@ WINDOW_FEATURES = [
     "score_drop", "trust_mean", "trust_min", "trust_slope", "cautious_share",
     "flood_delta", "flood_total",
 ]
+
+HISTORY_FEATURES = [
+    "history_hours", "history_transitions", "history_transition_rate",
