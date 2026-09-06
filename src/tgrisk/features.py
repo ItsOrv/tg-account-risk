@@ -143,3 +143,5 @@ WINDOW_FEATURES = [
 
 HISTORY_FEATURES = [
     "history_hours", "history_transitions", "history_transition_rate",
+    "history_cautious_share", "history_score_mean", "history_score_min",
+]
