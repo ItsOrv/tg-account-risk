@@ -6,3 +6,5 @@ an operator's review queue is worth opening.
 """
 from __future__ import annotations
 
+from dataclasses import asdict, dataclass
+
