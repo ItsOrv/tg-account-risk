@@ -3,3 +3,6 @@
 ROC-AUC is reported because people ask for it, but at a 0.3% positive rate it
 flatters everything. Average precision and precision@k are what decide whether
 an operator's review queue is worth opening.
+"""
+from __future__ import annotations
+
