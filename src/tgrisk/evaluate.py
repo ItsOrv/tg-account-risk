@@ -13,3 +13,5 @@ from sklearn.metrics import average_precision_score, roc_auc_score
 
 
 @dataclass
+class Metrics:
+    n_test: int
