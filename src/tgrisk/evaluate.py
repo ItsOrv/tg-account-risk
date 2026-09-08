@@ -10,3 +10,6 @@ from dataclasses import asdict, dataclass
 
 import numpy as np
 from sklearn.metrics import average_precision_score, roc_auc_score
+
+
+@dataclass
