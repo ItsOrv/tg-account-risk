@@ -22,3 +22,6 @@ class Metrics:
     ap_high: float
     roc_auc: float
     precision_at_1pct: float
+    recall_at_1pct: float
+    lift_at_1pct: float
+
