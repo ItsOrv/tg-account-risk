@@ -18,3 +18,5 @@ class Metrics:
     n_positive: int
     positive_rate: float
     average_precision: float
+    ap_low: float
+    ap_high: float
