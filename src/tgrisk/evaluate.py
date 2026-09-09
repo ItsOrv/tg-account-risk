@@ -25,3 +25,5 @@ class Metrics:
     recall_at_1pct: float
     lift_at_1pct: float
 
+    def as_dict(self) -> dict:
+        return asdict(self)
