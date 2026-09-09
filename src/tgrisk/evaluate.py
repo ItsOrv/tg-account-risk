@@ -20,3 +20,5 @@ class Metrics:
     average_precision: float
     ap_low: float
     ap_high: float
+    roc_auc: float
+    precision_at_1pct: float
