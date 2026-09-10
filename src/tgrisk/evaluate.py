@@ -27,3 +27,5 @@ class Metrics:
 
     def as_dict(self) -> dict:
         return asdict(self)
+
+
