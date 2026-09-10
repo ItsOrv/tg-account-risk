@@ -34,3 +34,6 @@ def precision_at_k(y_true: np.ndarray, scores: np.ndarray, k_fraction: float = 0
     k = max(int(round(len(scores) * k_fraction)), 1)
     top = np.argsort(scores)[::-1][:k]
     hits = int(y_true[top].sum())
+    total = int(y_true.sum())
+    return hits / k, (hits / total if total else 0.0)
+
