@@ -32,3 +32,5 @@ class Metrics:
 def precision_at_k(y_true: np.ndarray, scores: np.ndarray, k_fraction: float = 0.01):
     """Precision and recall if an operator reviews the top k_fraction by score."""
     k = max(int(round(len(scores) * k_fraction)), 1)
+    top = np.argsort(scores)[::-1][:k]
+    hits = int(y_true[top].sum())
