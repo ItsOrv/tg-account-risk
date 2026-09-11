@@ -37,3 +37,5 @@ def precision_at_k(y_true: np.ndarray, scores: np.ndarray, k_fraction: float = 0
     total = int(y_true.sum())
     return hits / k, (hits / total if total else 0.0)
 
+
+def bootstrap_average_precision(y_true, scores, n_resamples=400, seed=0):
