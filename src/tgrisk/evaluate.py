@@ -41,3 +41,6 @@ def precision_at_k(y_true: np.ndarray, scores: np.ndarray, k_fraction: float = 0
 def bootstrap_average_precision(y_true, scores, n_resamples=400, seed=0):
     """Percentile interval for AP. With a few hundred positives it is wide."""
     rng = np.random.default_rng(seed)
+    values = []
+    size = len(y_true)
+
