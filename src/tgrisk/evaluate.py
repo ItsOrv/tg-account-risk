@@ -53,3 +53,6 @@ def bootstrap_average_precision(y_true, scores, n_resamples=400, seed=0):
     if not values:
         return float("nan"), float("nan")
     return float(np.percentile(values, 2.5)), float(np.percentile(values, 97.5))
+
+
+def evaluate(y_true: np.ndarray, scores: np.ndarray, seed: int = 0) -> Metrics:
