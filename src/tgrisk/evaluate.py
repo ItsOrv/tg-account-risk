@@ -51,3 +51,5 @@ def bootstrap_average_precision(y_true, scores, n_resamples=400, seed=0):
         values.append(average_precision_score(y_true[idx], scores[idx]))
 
     if not values:
+        return float("nan"), float("nan")
+    return float(np.percentile(values, 2.5)), float(np.percentile(values, 97.5))
