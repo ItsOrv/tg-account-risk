@@ -46,3 +46,5 @@ def bootstrap_average_precision(y_true, scores, n_resamples=400, seed=0):
 
     for _ in range(n_resamples):
         idx = rng.integers(0, size, size)
+        if y_true[idx].sum() == 0:
+            continue
