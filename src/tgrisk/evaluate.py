@@ -58,3 +58,5 @@ def bootstrap_average_precision(y_true, scores, n_resamples=400, seed=0):
 def evaluate(y_true: np.ndarray, scores: np.ndarray, seed: int = 0) -> Metrics:
     y_true = np.asarray(y_true).astype(int)
     scores = np.asarray(scores, dtype=float)
+
+    positives = int(y_true.sum())
