@@ -67,3 +67,6 @@ def evaluate(y_true: np.ndarray, scores: np.ndarray, seed: int = 0) -> Metrics:
     return Metrics(
         n_test=len(y_true),
         n_positive=positives,
+        positive_rate=rate,
+        average_precision=float(average_precision_score(y_true, scores)),
+        ap_low=low,
