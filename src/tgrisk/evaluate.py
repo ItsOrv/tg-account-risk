@@ -63,3 +63,5 @@ def evaluate(y_true: np.ndarray, scores: np.ndarray, seed: int = 0) -> Metrics:
     rate = positives / len(y_true) if len(y_true) else 0.0
     precision, recall = precision_at_k(y_true, scores)
     low, high = bootstrap_average_precision(y_true, scores, seed=seed)
+
+    return Metrics(
