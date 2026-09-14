@@ -65,3 +65,5 @@ def evaluate(y_true: np.ndarray, scores: np.ndarray, seed: int = 0) -> Metrics:
     low, high = bootstrap_average_precision(y_true, scores, seed=seed)
 
     return Metrics(
+        n_test=len(y_true),
+        n_positive=positives,
