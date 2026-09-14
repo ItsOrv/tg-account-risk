@@ -70,3 +70,5 @@ def evaluate(y_true: np.ndarray, scores: np.ndarray, seed: int = 0) -> Metrics:
         positive_rate=rate,
         average_precision=float(average_precision_score(y_true, scores)),
         ap_low=low,
+        ap_high=high,
+        roc_auc=float(roc_auc_score(y_true, scores)),
