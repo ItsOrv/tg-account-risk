@@ -75,3 +75,4 @@ def evaluate(y_true: np.ndarray, scores: np.ndarray, seed: int = 0) -> Metrics:
         precision_at_1pct=precision,
         recall_at_1pct=recall,
         lift_at_1pct=(precision / rate) if rate else float("nan"),
+    )
