@@ -11,3 +11,5 @@ Both are reported. When they disagree by a lot, the model is leaking.
 """
 from __future__ import annotations
 
+from dataclasses import dataclass
+
