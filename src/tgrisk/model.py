@@ -8,3 +8,6 @@ Two splits, because they answer different questions:
   account is fragile rather than learning what degradation looks like.
 
 Both are reported. When they disagree by a lot, the model is leaking.
+"""
+from __future__ import annotations
+
