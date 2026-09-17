@@ -18,3 +18,5 @@ import pandas as pd
 from sklearn.ensemble import HistGradientBoostingClassifier
 from sklearn.pipeline import Pipeline
 
+from .features import FEATURE_COLUMNS
+
