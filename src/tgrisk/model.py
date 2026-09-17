@@ -20,3 +20,6 @@ from sklearn.pipeline import Pipeline
 
 from .features import FEATURE_COLUMNS
 
+
+@dataclass(frozen=True)
+class Split:
