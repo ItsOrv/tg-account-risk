@@ -28,3 +28,5 @@ class Split:
     test: pd.DataFrame
 
     def matrices(self):
+        return (
+            self.train[FEATURE_COLUMNS].to_numpy(),
