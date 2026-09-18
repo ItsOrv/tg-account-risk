@@ -23,3 +23,5 @@ from .features import FEATURE_COLUMNS
 
 @dataclass(frozen=True)
 class Split:
+    name: str
+    train: pd.DataFrame
