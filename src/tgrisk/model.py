@@ -25,3 +25,6 @@ from .features import FEATURE_COLUMNS
 class Split:
     name: str
     train: pd.DataFrame
+    test: pd.DataFrame
+
+    def matrices(self):
