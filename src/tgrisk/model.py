@@ -30,3 +30,5 @@ class Split:
     def matrices(self):
         return (
             self.train[FEATURE_COLUMNS].to_numpy(),
+            self.train["degraded_within_horizon"].to_numpy(),
+            self.test[FEATURE_COLUMNS].to_numpy(),
