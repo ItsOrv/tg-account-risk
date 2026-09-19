@@ -35,3 +35,5 @@ class Split:
             self.test["degraded_within_horizon"].to_numpy(),
         )
 
+
+def time_split(dataset: pd.DataFrame, train_fraction: float = 0.6) -> Split:
