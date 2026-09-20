@@ -44,3 +44,6 @@ def time_split(dataset: pd.DataFrame, train_fraction: float = 0.6) -> Split:
     _require_positives(train, test, "time")
     return Split("time", train, test)
 
+
+def account_split(dataset: pd.DataFrame, train_fraction: float = 0.6, seed: int = 0) -> Split:
+    accounts = np.sort(dataset["account_id"].unique())
