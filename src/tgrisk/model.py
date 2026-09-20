@@ -42,3 +42,5 @@ def time_split(dataset: pd.DataFrame, train_fraction: float = 0.6) -> Split:
     train = ordered[ordered["decision_at"] <= cutoff]
     test = ordered[ordered["decision_at"] > cutoff]
     _require_positives(train, test, "time")
+    return Split("time", train, test)
+
