@@ -39,3 +39,6 @@ class Split:
 def time_split(dataset: pd.DataFrame, train_fraction: float = 0.6) -> Split:
     ordered = dataset.sort_values("decision_at")
     cutoff = ordered["decision_at"].quantile(train_fraction)
+    train = ordered[ordered["decision_at"] <= cutoff]
+    test = ordered[ordered["decision_at"] > cutoff]
+    _require_positives(train, test, "time")
