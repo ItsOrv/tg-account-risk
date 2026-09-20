@@ -47,3 +47,5 @@ def time_split(dataset: pd.DataFrame, train_fraction: float = 0.6) -> Split:
 
 def account_split(dataset: pd.DataFrame, train_fraction: float = 0.6, seed: int = 0) -> Split:
     accounts = np.sort(dataset["account_id"].unique())
+    rng = np.random.default_rng(seed)
+    rng.shuffle(accounts)
