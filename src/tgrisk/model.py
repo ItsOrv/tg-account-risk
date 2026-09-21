@@ -49,3 +49,5 @@ def account_split(dataset: pd.DataFrame, train_fraction: float = 0.6, seed: int 
     accounts = np.sort(dataset["account_id"].unique())
     rng = np.random.default_rng(seed)
     rng.shuffle(accounts)
+    cut = int(len(accounts) * train_fraction)
+    train_accounts = set(accounts[:cut])
