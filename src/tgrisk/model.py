@@ -56,3 +56,5 @@ def account_split(dataset: pd.DataFrame, train_fraction: float = 0.6, seed: int 
     _require_positives(dataset[mask], dataset[~mask], "account")
     return Split("account", dataset[mask], dataset[~mask])
 
+
+def _require_positives(train: pd.DataFrame, test: pd.DataFrame, name: str) -> None:
