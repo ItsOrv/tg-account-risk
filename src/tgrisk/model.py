@@ -61,3 +61,5 @@ def _require_positives(train: pd.DataFrame, test: pd.DataFrame, name: str) -> No
     for part, frame in (("train", train), ("test", test)):
         positives = int(frame["degraded_within_horizon"].sum())
         if positives == 0:
+            raise ValueError(
+                f"{name} split leaves no positives in {part}; "
