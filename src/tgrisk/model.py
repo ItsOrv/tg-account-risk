@@ -63,3 +63,6 @@ def _require_positives(train: pd.DataFrame, test: pd.DataFrame, name: str) -> No
         if positives == 0:
             raise ValueError(
                 f"{name} split leaves no positives in {part}; "
+                "simulate more accounts or raise risk_multiplier"
+            )
+
