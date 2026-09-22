@@ -58,3 +58,6 @@ def account_split(dataset: pd.DataFrame, train_fraction: float = 0.6, seed: int 
 
 
 def _require_positives(train: pd.DataFrame, test: pd.DataFrame, name: str) -> None:
+    for part, frame in (("train", train), ("test", test)):
+        positives = int(frame["degraded_within_horizon"].sum())
+        if positives == 0:
