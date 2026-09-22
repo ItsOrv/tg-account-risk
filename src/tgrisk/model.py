@@ -66,3 +66,5 @@ def _require_positives(train: pd.DataFrame, test: pd.DataFrame, name: str) -> No
                 "simulate more accounts or raise risk_multiplier"
             )
 
+
+def build_model(seed: int = 0) -> Pipeline:
