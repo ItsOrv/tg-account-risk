@@ -68,3 +68,5 @@ def _require_positives(train: pd.DataFrame, test: pd.DataFrame, name: str) -> No
 
 
 def build_model(seed: int = 0) -> Pipeline:
+    # Trees handle the raw scales fine, so no scaler. class_weight balanced
+    # matters far more here: positives are well under one percent.
