@@ -75,3 +75,5 @@ def build_model(seed: int = 0) -> Pipeline:
             (
                 "gbdt",
                 HistGradientBoostingClassifier(
+                    max_iter=300,
+                    learning_rate=0.06,
