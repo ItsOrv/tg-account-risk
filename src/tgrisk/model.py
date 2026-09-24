@@ -77,3 +77,6 @@ def build_model(seed: int = 0) -> Pipeline:
                 HistGradientBoostingClassifier(
                     max_iter=300,
                     learning_rate=0.06,
+                    max_leaf_nodes=15,
+                    min_samples_leaf=40,
+                    l2_regularization=1.0,
