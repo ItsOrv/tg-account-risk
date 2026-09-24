@@ -80,3 +80,5 @@ def build_model(seed: int = 0) -> Pipeline:
                     max_leaf_nodes=15,
                     min_samples_leaf=40,
                     l2_regularization=1.0,
+                    early_stopping=True,
+                    validation_fraction=0.15,
