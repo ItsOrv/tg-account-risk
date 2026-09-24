@@ -82,3 +82,6 @@ def build_model(seed: int = 0) -> Pipeline:
                     l2_regularization=1.0,
                     early_stopping=True,
                     validation_fraction=0.15,
+                    class_weight="balanced",
+                    random_state=seed,
+                ),
