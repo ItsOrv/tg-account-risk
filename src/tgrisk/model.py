@@ -89,3 +89,6 @@ def build_model(seed: int = 0) -> Pipeline:
         ]
     )
 
+
+def score_baseline(frame: pd.DataFrame) -> np.ndarray:
+    """What you get without a model: the lower the recent health score, the worse.
