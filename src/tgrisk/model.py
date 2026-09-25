@@ -87,3 +87,5 @@ def build_model(seed: int = 0) -> Pipeline:
                 ),
             )
         ]
+    )
+
