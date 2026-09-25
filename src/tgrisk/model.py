@@ -85,3 +85,5 @@ def build_model(seed: int = 0) -> Pipeline:
                     class_weight="balanced",
                     random_state=seed,
                 ),
+            )
+        ]
