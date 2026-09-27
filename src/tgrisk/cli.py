@@ -13,3 +13,5 @@ from .features import FEATURE_COLUMNS, WindowSpec, build_dataset
 from .model import account_split, build_model, score_baseline, time_split
 from .simulate import SimulationConfig, simulate
 
+
+def _simulate(args) -> pd.DataFrame:
