@@ -15,3 +15,5 @@ from .simulate import SimulationConfig, simulate
 
 
 def _simulate(args) -> pd.DataFrame:
+    return simulate(
+        SimulationConfig(
