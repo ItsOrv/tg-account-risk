@@ -17,3 +17,6 @@ from .simulate import SimulationConfig, simulate
 def _simulate(args) -> pd.DataFrame:
     return simulate(
         SimulationConfig(
+            n_accounts=args.accounts,
+            days=args.days,
+            seed=args.seed,
