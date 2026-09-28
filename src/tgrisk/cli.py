@@ -20,3 +20,5 @@ def _simulate(args) -> pd.DataFrame:
             n_accounts=args.accounts,
             days=args.days,
             seed=args.seed,
+            risk_multiplier=args.risk_multiplier,
+        )
