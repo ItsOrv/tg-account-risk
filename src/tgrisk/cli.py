@@ -24,3 +24,6 @@ def _simulate(args) -> pd.DataFrame:
         )
     )
 
+
+def cmd_simulate(args) -> int:
+    frame = _simulate(args)
