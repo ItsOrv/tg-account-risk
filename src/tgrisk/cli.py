@@ -27,3 +27,5 @@ def _simulate(args) -> pd.DataFrame:
 
 def cmd_simulate(args) -> int:
     frame = _simulate(args)
+    frame.to_parquet(args.out, index=False)
+    degraded = frame["trust_level"].isin(["restricted", "cooldown"])
