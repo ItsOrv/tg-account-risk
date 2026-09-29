@@ -29,3 +29,6 @@ def cmd_simulate(args) -> int:
     frame = _simulate(args)
     frame.to_parquet(args.out, index=False)
     degraded = frame["trust_level"].isin(["restricted", "cooldown"])
+    print(f"wrote {len(frame):,} samples to {args.out}")
+    print(f"accounts that degraded: {frame.loc[degraded, 'account_id'].nunique()} / {args.accounts}")
+    return 0
