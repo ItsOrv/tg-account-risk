@@ -36,3 +36,6 @@ def cmd_simulate(args) -> int:
 
 def cmd_build(args) -> int:
     frame = pd.read_parquet(args.samples)
+    dataset = build_dataset(
+        frame,
+        WindowSpec(
