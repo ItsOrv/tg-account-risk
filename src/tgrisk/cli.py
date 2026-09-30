@@ -32,3 +32,5 @@ def cmd_simulate(args) -> int:
     print(f"wrote {len(frame):,} samples to {args.out}")
     print(f"accounts that degraded: {frame.loc[degraded, 'account_id'].nunique()} / {args.accounts}")
     return 0
+
+
