@@ -34,3 +34,5 @@ def cmd_simulate(args) -> int:
     return 0
 
 
+def cmd_build(args) -> int:
+    frame = pd.read_parquet(args.samples)
