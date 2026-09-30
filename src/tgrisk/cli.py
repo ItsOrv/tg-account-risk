@@ -39,3 +39,5 @@ def cmd_build(args) -> int:
     dataset = build_dataset(
         frame,
         WindowSpec(
+            lookback_hours=args.lookback,
+            horizon_hours=args.horizon,
