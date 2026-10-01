@@ -43,3 +43,6 @@ def cmd_build(args) -> int:
             horizon_hours=args.horizon,
             stride_hours=args.stride,
         ),
+    )
+    dataset.to_parquet(args.out, index=False)
+    positives = int(dataset["degraded_within_horizon"].sum())
