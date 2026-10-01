@@ -41,3 +41,5 @@ def cmd_build(args) -> int:
         WindowSpec(
             lookback_hours=args.lookback,
             horizon_hours=args.horizon,
+            stride_hours=args.stride,
+        ),
