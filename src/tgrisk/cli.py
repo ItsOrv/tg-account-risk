@@ -46,3 +46,5 @@ def cmd_build(args) -> int:
     )
     dataset.to_parquet(args.out, index=False)
     positives = int(dataset["degraded_within_horizon"].sum())
+    print(f"wrote {len(dataset):,} windows to {args.out}")
+    print(f"positives: {positives:,} ({positives / len(dataset):.3%})")
