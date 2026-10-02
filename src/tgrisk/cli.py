@@ -50,3 +50,6 @@ def cmd_build(args) -> int:
     print(f"positives: {positives:,} ({positives / len(dataset):.3%})")
     return 0
 
+
+def cmd_train(args) -> int:
+    dataset = pd.read_parquet(args.dataset)
