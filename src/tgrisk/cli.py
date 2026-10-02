@@ -58,3 +58,5 @@ def cmd_train(args) -> int:
     for split in (time_split(dataset), account_split(dataset, seed=args.seed)):
         x_train, y_train, x_test, y_test = split.matrices()
 
+        model = build_model(seed=args.seed)
+        model.fit(x_train, y_train)
