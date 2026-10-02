@@ -55,3 +55,6 @@ def cmd_train(args) -> int:
     dataset = pd.read_parquet(args.dataset)
     results = {}
 
+    for split in (time_split(dataset), account_split(dataset, seed=args.seed)):
+        x_train, y_train, x_test, y_test = split.matrices()
+
