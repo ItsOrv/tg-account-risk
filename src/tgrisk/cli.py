@@ -53,3 +53,5 @@ def cmd_build(args) -> int:
 
 def cmd_train(args) -> int:
     dataset = pd.read_parquet(args.dataset)
+    results = {}
+
