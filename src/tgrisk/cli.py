@@ -62,3 +62,6 @@ def cmd_train(args) -> int:
         model.fit(x_train, y_train)
         scores = model.predict_proba(x_test)[:, 1]
 
+        results[split.name] = {
+            "model": evaluate(y_test, scores, seed=args.seed).as_dict(),
+            "baseline": evaluate(y_test, score_baseline(split.test), seed=args.seed).as_dict(),
