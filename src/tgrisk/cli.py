@@ -60,3 +60,5 @@ def cmd_train(args) -> int:
 
         model = build_model(seed=args.seed)
         model.fit(x_train, y_train)
+        scores = model.predict_proba(x_test)[:, 1]
+
