@@ -67,3 +67,5 @@ def cmd_train(args) -> int:
             "baseline": evaluate(y_test, score_baseline(split.test), seed=args.seed).as_dict(),
         }
 
+    print(json.dumps(results, indent=2))
+    if args.out:
