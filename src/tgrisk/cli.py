@@ -72,3 +72,5 @@ def cmd_train(args) -> int:
         Path(args.out).write_text(json.dumps(results, indent=2), encoding="utf-8")
 
     _print_summary(results)
+    return 0
+
