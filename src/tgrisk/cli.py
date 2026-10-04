@@ -74,3 +74,5 @@ def cmd_train(args) -> int:
     _print_summary(results)
     return 0
 
+
+def _print_summary(results: dict) -> None:
