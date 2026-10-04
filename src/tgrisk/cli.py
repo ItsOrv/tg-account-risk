@@ -76,3 +76,6 @@ def cmd_train(args) -> int:
 
 
 def _print_summary(results: dict) -> None:
+    print("\nsplit     model AP    baseline AP   lift@1%   positives")
+    for name, payload in results.items():
+        model, baseline = payload["model"], payload["baseline"]
