@@ -81,3 +81,5 @@ def _print_summary(results: dict) -> None:
         model, baseline = payload["model"], payload["baseline"]
         print(
             f"{name:9} {model['average_precision']:.4f}     "
+            f"{baseline['average_precision']:.4f}        "
+            f"{model['lift_at_1pct']:5.1f}x   {model['n_positive']}"
