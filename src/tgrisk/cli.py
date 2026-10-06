@@ -86,3 +86,5 @@ def _print_summary(results: dict) -> None:
         )
 
 
+def cmd_power(args) -> int:
+    from .power import summarise, sweep
