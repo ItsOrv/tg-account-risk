@@ -91,3 +91,5 @@ def cmd_power(args) -> int:
 
     frame = sweep(
         multipliers=tuple(args.multipliers),
+        n_accounts=args.accounts,
+        days=args.days,
