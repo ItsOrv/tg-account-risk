@@ -93,3 +93,5 @@ def cmd_power(args) -> int:
         multipliers=tuple(args.multipliers),
         n_accounts=args.accounts,
         days=args.days,
+        seeds=tuple(range(args.repeats)),
+    )
