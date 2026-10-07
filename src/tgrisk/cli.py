@@ -95,3 +95,6 @@ def cmd_power(args) -> int:
         days=args.days,
         seeds=tuple(range(args.repeats)),
     )
+    summary = summarise(frame)
+    print(summary.to_string(index=False))
+    if args.out:
