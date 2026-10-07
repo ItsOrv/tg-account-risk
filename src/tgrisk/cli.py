@@ -98,3 +98,5 @@ def cmd_power(args) -> int:
     summary = summarise(frame)
     print(summary.to_string(index=False))
     if args.out:
+        summary.to_csv(args.out, index=False)
+    return 0
