@@ -102,3 +102,6 @@ def cmd_power(args) -> int:
     return 0
 
 
+def main(argv=None) -> int:
+    parser = argparse.ArgumentParser(prog="tgrisk", description=__doc__)
+    sub = parser.add_subparsers(dest="command", required=True)
