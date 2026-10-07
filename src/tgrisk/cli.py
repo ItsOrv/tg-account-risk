@@ -100,3 +100,5 @@ def cmd_power(args) -> int:
     if args.out:
         summary.to_csv(args.out, index=False)
     return 0
+
+
