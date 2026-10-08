@@ -109,3 +109,6 @@ def main(argv=None) -> int:
     p = sub.add_parser("simulate", help="generate telemetry")
     p.add_argument("--accounts", type=int, default=800)
     p.add_argument("--days", type=int, default=40)
+    p.add_argument("--risk-multiplier", type=float, default=1.0)
+    p.add_argument("--seed", type=int, default=0)
+    p.add_argument("--out", default="samples.parquet")
