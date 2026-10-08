@@ -107,3 +107,5 @@ def main(argv=None) -> int:
     sub = parser.add_subparsers(dest="command", required=True)
 
     p = sub.add_parser("simulate", help="generate telemetry")
+    p.add_argument("--accounts", type=int, default=800)
+    p.add_argument("--days", type=int, default=40)
