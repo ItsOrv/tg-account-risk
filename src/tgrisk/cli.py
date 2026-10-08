@@ -105,3 +105,5 @@ def cmd_power(args) -> int:
 def main(argv=None) -> int:
     parser = argparse.ArgumentParser(prog="tgrisk", description=__doc__)
     sub = parser.add_subparsers(dest="command", required=True)
+
+    p = sub.add_parser("simulate", help="generate telemetry")
