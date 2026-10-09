@@ -114,3 +114,6 @@ def main(argv=None) -> int:
     p.add_argument("--out", default="samples.parquet")
     p.set_defaults(func=cmd_simulate)
 
+    p = sub.add_parser("build", help="turn samples into a labelled dataset")
+    p.add_argument("--samples", default="samples.parquet")
+    p.add_argument("--lookback", type=int, default=48)
