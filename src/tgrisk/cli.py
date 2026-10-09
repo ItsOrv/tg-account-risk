@@ -121,3 +121,6 @@ def main(argv=None) -> int:
     p.add_argument("--stride", type=int, default=6)
     p.add_argument("--out", default="dataset.parquet")
     p.set_defaults(func=cmd_build)
+
+    p = sub.add_parser("train", help="fit and evaluate against the baseline")
+    p.add_argument("--dataset", default="dataset.parquet")
