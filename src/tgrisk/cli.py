@@ -117,3 +117,5 @@ def main(argv=None) -> int:
     p = sub.add_parser("build", help="turn samples into a labelled dataset")
     p.add_argument("--samples", default="samples.parquet")
     p.add_argument("--lookback", type=int, default=48)
+    p.add_argument("--horizon", type=int, default=24)
+    p.add_argument("--stride", type=int, default=6)
