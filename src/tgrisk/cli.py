@@ -131,3 +131,5 @@ def main(argv=None) -> int:
     p = sub.add_parser("power", help="sweep the event rate to find the detection floor")
     p.add_argument("--multipliers", type=float, nargs="+", default=[1, 5, 20, 60, 150])
     p.add_argument("--accounts", type=int, default=600)
+    p.add_argument("--days", type=int, default=40)
+    p.add_argument("--repeats", type=int, default=3)
