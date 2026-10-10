@@ -128,3 +128,6 @@ def main(argv=None) -> int:
     p.add_argument("--out")
     p.set_defaults(func=cmd_train)
 
+    p = sub.add_parser("power", help="sweep the event rate to find the detection floor")
+    p.add_argument("--multipliers", type=float, nargs="+", default=[1, 5, 20, 60, 150])
+    p.add_argument("--accounts", type=int, default=600)
