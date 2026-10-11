@@ -135,3 +135,6 @@ def main(argv=None) -> int:
     p.add_argument("--repeats", type=int, default=3)
     p.add_argument("--out")
     p.set_defaults(func=cmd_power)
+
+    args = parser.parse_args(argv)
+    return args.func(args)
