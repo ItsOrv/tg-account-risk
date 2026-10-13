@@ -8,3 +8,5 @@ from tgrisk.simulate import SimulationConfig, simulate
 
 @pytest.fixture(scope="module")
 def dataset():
+    frame = simulate(SimulationConfig(n_accounts=40, days=12, seed=0, risk_multiplier=120))
+    return build_dataset(frame, WindowSpec(lookback_hours=24, horizon_hours=12, stride_hours=6))
