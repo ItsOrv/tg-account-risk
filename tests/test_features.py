@@ -13,3 +13,5 @@ def dataset():
 
 
 def test_every_declared_feature_is_present(dataset):
+    missing = set(FEATURE_COLUMNS) - set(dataset.columns)
+    assert not missing, f"declared but not produced: {sorted(missing)}"
