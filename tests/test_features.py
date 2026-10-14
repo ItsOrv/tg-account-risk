@@ -18,3 +18,5 @@ def test_every_declared_feature_is_present(dataset):
 
 
 def test_features_are_finite(dataset):
+    assert np.isfinite(dataset[FEATURE_COLUMNS].to_numpy()).all()
+
