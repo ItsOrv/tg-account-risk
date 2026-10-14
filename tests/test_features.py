@@ -22,3 +22,6 @@ def test_features_are_finite(dataset):
 
 
 def test_label_is_binary_and_has_both_classes(dataset):
+    assert set(dataset["degraded_within_horizon"].unique()) == {0, 1}
+
+
