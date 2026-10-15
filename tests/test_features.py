@@ -27,3 +27,5 @@ def test_label_is_binary_and_has_both_classes(dataset):
 
 def test_windows_are_only_emitted_while_healthy(dataset):
     """trust_min is the numeric code; cautious is 2, anything worse is below."""
+    assert (dataset["trust_min"] >= 2).all()
+
