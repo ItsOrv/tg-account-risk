@@ -29,3 +29,6 @@ def test_windows_are_only_emitted_while_healthy(dataset):
     """trust_min is the numeric code; cautious is 2, anything worse is below."""
     assert (dataset["trust_min"] >= 2).all()
 
+
+def test_rows_are_ordered_by_decision_time(dataset):
+    assert dataset["decision_at"].is_monotonic_increasing
