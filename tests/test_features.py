@@ -34,3 +34,6 @@ def test_rows_are_ordered_by_decision_time(dataset):
     assert dataset["decision_at"].is_monotonic_increasing
 
 
+def test_history_never_reaches_into_the_horizon():
+    """history_hours must equal the time before the decision point, not after."""
+    frame = simulate(SimulationConfig(n_accounts=3, days=10, seed=1))
