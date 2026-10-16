@@ -39,3 +39,5 @@ def test_history_never_reaches_into_the_horizon():
     frame = simulate(SimulationConfig(n_accounts=3, days=10, seed=1))
     spec = WindowSpec(lookback_hours=24, horizon_hours=12, stride_hours=24)
     dataset = build_dataset(frame, spec)
+
+    first = dataset.iloc[0]
