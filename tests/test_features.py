@@ -46,3 +46,6 @@ def test_history_never_reaches_into_the_horizon():
     assert first["history_hours"] == pytest.approx(elapsed + 1, abs=1.0)
 
 
+def test_short_series_is_rejected():
+    frame = simulate(SimulationConfig(n_accounts=2, days=1, seed=0))
+    with pytest.raises(ValueError, match="no windows"):
