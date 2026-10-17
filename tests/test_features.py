@@ -44,3 +44,5 @@ def test_history_never_reaches_into_the_horizon():
     start = frame["recorded_at"].min()
     elapsed = (first["decision_at"] - start).total_seconds() / 3600
     assert first["history_hours"] == pytest.approx(elapsed + 1, abs=1.0)
+
+
