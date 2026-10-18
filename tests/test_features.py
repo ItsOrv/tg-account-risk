@@ -56,3 +56,5 @@ def test_short_series_is_rejected():
 def test_window_spec_rejects_non_positive(field):
     with pytest.raises(ValueError, match=field):
         WindowSpec(**{field: 0})
+
+
