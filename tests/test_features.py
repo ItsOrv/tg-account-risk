@@ -58,3 +58,5 @@ def test_window_spec_rejects_non_positive(field):
         WindowSpec(**{field: 0})
 
 
+def test_sampling_rate_needs_two_points():
+    frame = pd.DataFrame(
