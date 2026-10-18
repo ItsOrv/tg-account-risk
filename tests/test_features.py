@@ -51,3 +51,5 @@ def test_short_series_is_rejected():
     with pytest.raises(ValueError, match="no windows"):
         build_dataset(frame, WindowSpec(lookback_hours=48, horizon_hours=24))
 
+
+@pytest.mark.parametrize("field", ["lookback_hours", "horizon_hours", "stride_hours"])
