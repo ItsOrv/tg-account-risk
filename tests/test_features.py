@@ -68,3 +68,5 @@ def test_sampling_rate_needs_two_points():
             "flood_count": [0],
         }
     )
+    with pytest.raises(ValueError, match="two samples"):
+        build_dataset(frame)
