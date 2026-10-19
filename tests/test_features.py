@@ -63,3 +63,5 @@ def test_sampling_rate_needs_two_points():
         {
             "account_id": [0],
             "recorded_at": pd.to_datetime(["2026-06-16"], utc=True),
+            "trust_level": ["trusted"],
+            "score": [80.0],
