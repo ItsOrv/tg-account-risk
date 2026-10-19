@@ -60,3 +60,6 @@ def test_window_spec_rejects_non_positive(field):
 
 def test_sampling_rate_needs_two_points():
     frame = pd.DataFrame(
+        {
+            "account_id": [0],
+            "recorded_at": pd.to_datetime(["2026-06-16"], utc=True),
