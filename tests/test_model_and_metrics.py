@@ -5,3 +5,5 @@ import pytest
 from tgrisk.evaluate import evaluate, precision_at_k
 from tgrisk.features import WindowSpec, build_dataset
 from tgrisk.model import account_split, build_model, score_baseline, time_split
+from tgrisk.simulate import SimulationConfig, simulate
+
