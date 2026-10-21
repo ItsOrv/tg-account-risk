@@ -12,3 +12,6 @@ from tgrisk.simulate import SimulationConfig, simulate
 def dataset():
     frame = simulate(SimulationConfig(n_accounts=60, days=14, seed=0, risk_multiplier=150))
     return build_dataset(frame, WindowSpec(lookback_hours=24, horizon_hours=12, stride_hours=6))
+
+
+def test_time_split_does_not_leak_the_future(dataset):
