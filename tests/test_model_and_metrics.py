@@ -22,3 +22,5 @@ def test_time_split_does_not_leak_the_future(dataset):
 def test_account_split_shares_no_accounts(dataset):
     split = account_split(dataset, seed=0)
     assert not set(split.train["account_id"]) & set(split.test["account_id"])
+
+
