@@ -17,3 +17,5 @@ def dataset():
 def test_time_split_does_not_leak_the_future(dataset):
     split = time_split(dataset)
     assert split.train["decision_at"].max() <= split.test["decision_at"].min()
+
+
