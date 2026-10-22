@@ -19,3 +19,6 @@ def test_time_split_does_not_leak_the_future(dataset):
     assert split.train["decision_at"].max() <= split.test["decision_at"].min()
 
 
+def test_account_split_shares_no_accounts(dataset):
+    split = account_split(dataset, seed=0)
+    assert not set(split.train["account_id"]) & set(split.test["account_id"])
