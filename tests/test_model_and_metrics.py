@@ -31,3 +31,6 @@ def test_splits_keep_every_row(dataset):
 
 def test_split_refuses_to_hide_an_empty_positive_class():
     frame = pd.DataFrame(
+        {
+            "account_id": [0, 1] * 10,
+            "decision_at": pd.date_range("2026-06-16", periods=20, freq="h", tz="UTC"),
