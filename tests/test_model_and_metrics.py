@@ -29,3 +29,5 @@ def test_splits_keep_every_row(dataset):
         assert len(split.train) + len(split.test) == len(dataset)
 
 
+def test_split_refuses_to_hide_an_empty_positive_class():
+    frame = pd.DataFrame(
