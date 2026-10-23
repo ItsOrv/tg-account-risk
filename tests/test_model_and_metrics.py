@@ -24,3 +24,6 @@ def test_account_split_shares_no_accounts(dataset):
     assert not set(split.train["account_id"]) & set(split.test["account_id"])
 
 
+def test_splits_keep_every_row(dataset):
+    for split in (time_split(dataset), account_split(dataset, seed=0)):
+        assert len(split.train) + len(split.test) == len(dataset)
