@@ -36,3 +36,5 @@ def test_split_refuses_to_hide_an_empty_positive_class():
             "decision_at": pd.date_range("2026-06-16", periods=20, freq="h", tz="UTC"),
             "degraded_within_horizon": [0] * 20,
         }
+    )
+    with pytest.raises(ValueError, match="no positives"):
