@@ -34,3 +34,5 @@ def test_split_refuses_to_hide_an_empty_positive_class():
         {
             "account_id": [0, 1] * 10,
             "decision_at": pd.date_range("2026-06-16", periods=20, freq="h", tz="UTC"),
+            "degraded_within_horizon": [0] * 20,
+        }
