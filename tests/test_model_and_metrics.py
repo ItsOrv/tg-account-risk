@@ -38,3 +38,6 @@ def test_split_refuses_to_hide_an_empty_positive_class():
         }
     )
     with pytest.raises(ValueError, match="no positives"):
+        time_split(frame)
+
+
