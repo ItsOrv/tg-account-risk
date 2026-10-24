@@ -41,3 +41,5 @@ def test_split_refuses_to_hide_an_empty_positive_class():
         time_split(frame)
 
 
+def test_model_beats_the_score_threshold(dataset):
+    split = account_split(dataset, seed=0)
