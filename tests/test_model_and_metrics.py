@@ -48,3 +48,5 @@ def test_model_beats_the_score_threshold(dataset):
     model = build_model(seed=0)
     model.fit(x_train, y_train)
 
+    trained = evaluate(y_test, model.predict_proba(x_test)[:, 1])
+    baseline = evaluate(y_test, score_baseline(split.test))
