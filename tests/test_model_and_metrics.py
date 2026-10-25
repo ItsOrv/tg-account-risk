@@ -43,3 +43,6 @@ def test_split_refuses_to_hide_an_empty_positive_class():
 
 def test_model_beats_the_score_threshold(dataset):
     split = account_split(dataset, seed=0)
+    x_train, y_train, x_test, y_test = split.matrices()
+
+    model = build_model(seed=0)
