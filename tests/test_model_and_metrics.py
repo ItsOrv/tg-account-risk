@@ -46,3 +46,5 @@ def test_model_beats_the_score_threshold(dataset):
     x_train, y_train, x_test, y_test = split.matrices()
 
     model = build_model(seed=0)
+    model.fit(x_train, y_train)
+
