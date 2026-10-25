@@ -50,3 +50,6 @@ def test_model_beats_the_score_threshold(dataset):
 
     trained = evaluate(y_test, model.predict_proba(x_test)[:, 1])
     baseline = evaluate(y_test, score_baseline(split.test))
+
+    assert trained.average_precision > baseline.average_precision
+
