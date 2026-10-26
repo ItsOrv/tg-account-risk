@@ -60,3 +60,5 @@ def test_precision_at_k_finds_a_planted_signal():
     scores = np.linspace(1, 0, 1000)
 
     precision, recall = precision_at_k(y_true, scores, k_fraction=0.01)
+    assert precision == 1.0
+    assert recall == 1.0
