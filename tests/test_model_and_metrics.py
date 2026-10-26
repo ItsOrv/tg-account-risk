@@ -55,3 +55,6 @@ def test_model_beats_the_score_threshold(dataset):
 
 
 def test_precision_at_k_finds_a_planted_signal():
+    y_true = np.zeros(1000, dtype=int)
+    y_true[:10] = 1
+    scores = np.linspace(1, 0, 1000)
