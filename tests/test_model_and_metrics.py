@@ -53,3 +53,5 @@ def test_model_beats_the_score_threshold(dataset):
 
     assert trained.average_precision > baseline.average_precision
 
+
+def test_precision_at_k_finds_a_planted_signal():
