@@ -67,3 +67,5 @@ def test_precision_at_k_finds_a_planted_signal():
 def test_metrics_report_the_class_balance():
     y_true = np.array([0] * 99 + [1])
     scores = np.random.default_rng(0).random(100)
+
+    metrics = evaluate(y_true, scores)
