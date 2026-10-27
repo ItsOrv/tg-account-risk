@@ -62,3 +62,6 @@ def test_precision_at_k_finds_a_planted_signal():
     precision, recall = precision_at_k(y_true, scores, k_fraction=0.01)
     assert precision == 1.0
     assert recall == 1.0
+
+
+def test_metrics_report_the_class_balance():
