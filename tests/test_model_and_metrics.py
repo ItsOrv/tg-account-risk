@@ -74,3 +74,6 @@ def test_metrics_report_the_class_balance():
     assert metrics.positive_rate == pytest.approx(0.01)
 
 
+def test_bootstrap_interval_brackets_the_estimate():
+    rng = np.random.default_rng(0)
+    y_true = (rng.random(2000) < 0.05).astype(int)
