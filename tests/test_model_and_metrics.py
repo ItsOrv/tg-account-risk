@@ -77,3 +77,5 @@ def test_metrics_report_the_class_balance():
 def test_bootstrap_interval_brackets_the_estimate():
     rng = np.random.default_rng(0)
     y_true = (rng.random(2000) < 0.05).astype(int)
+    scores = y_true * 0.5 + rng.random(2000) * 0.5
+
