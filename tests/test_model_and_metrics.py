@@ -69,3 +69,6 @@ def test_metrics_report_the_class_balance():
     scores = np.random.default_rng(0).random(100)
 
     metrics = evaluate(y_true, scores)
+    assert metrics.n_test == 100
+    assert metrics.n_positive == 1
+    assert metrics.positive_rate == pytest.approx(0.01)
