@@ -79,3 +79,5 @@ def test_bootstrap_interval_brackets_the_estimate():
     y_true = (rng.random(2000) < 0.05).astype(int)
     scores = y_true * 0.5 + rng.random(2000) * 0.5
 
+    metrics = evaluate(y_true, scores)
+    assert metrics.ap_low <= metrics.average_precision <= metrics.ap_high
