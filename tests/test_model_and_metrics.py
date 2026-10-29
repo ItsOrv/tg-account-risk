@@ -84,3 +84,5 @@ def test_bootstrap_interval_brackets_the_estimate():
 
 
 def test_lift_is_one_for_random_scores():
+    rng = np.random.default_rng(1)
+    y_true = (rng.random(20000) < 0.02).astype(int)
