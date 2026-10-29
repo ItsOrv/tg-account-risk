@@ -81,3 +81,6 @@ def test_bootstrap_interval_brackets_the_estimate():
 
     metrics = evaluate(y_true, scores)
     assert metrics.ap_low <= metrics.average_precision <= metrics.ap_high
+
+
+def test_lift_is_one_for_random_scores():
