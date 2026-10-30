@@ -88,3 +88,4 @@ def test_lift_is_one_for_random_scores():
     y_true = (rng.random(20000) < 0.02).astype(int)
 
     metrics = evaluate(y_true, rng.random(20000))
+    assert 0.3 < metrics.lift_at_1pct < 3.0
