@@ -9,3 +9,6 @@ from tgrisk.simulate import (
     transition_matrix,
 )
 
+
+def test_transition_matrix_is_row_stochastic():
+    matrix = transition_matrix()
