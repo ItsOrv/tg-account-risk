@@ -14,3 +14,6 @@ def test_transition_matrix_is_row_stochastic():
     matrix = transition_matrix()
     assert list(matrix.index) == list(TRUST_LEVELS)
     np.testing.assert_allclose(matrix.sum(axis=1).to_numpy(), 1.0, atol=1e-12)
+    assert (matrix.to_numpy() >= 0).all()
+
+
