@@ -21,3 +21,6 @@ def test_dwell_dominates_every_row():
     """Accounts mostly stay put; a diagonal below 0.9 means the rates are wrong."""
     matrix = transition_matrix()
     assert (np.diag(matrix.to_numpy()) > 0.9).all()
+
+
+def test_simulate_shape_and_columns():
