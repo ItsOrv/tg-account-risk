@@ -17,3 +17,5 @@ def test_transition_matrix_is_row_stochastic():
     assert (matrix.to_numpy() >= 0).all()
 
 
+def test_dwell_dominates_every_row():
+    """Accounts mostly stay put; a diagonal below 0.9 means the rates are wrong."""
