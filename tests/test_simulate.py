@@ -28,3 +28,6 @@ def test_simulate_shape_and_columns():
     assert set(frame.columns) == {
         "account_id", "recorded_at", "trust_level", "score", "flood_count", "fragility",
     }
+    assert frame["account_id"].nunique() == 5
+    assert len(frame) == 5 * 2 * 24
+
