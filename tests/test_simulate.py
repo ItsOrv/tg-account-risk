@@ -26,3 +26,5 @@ def test_dwell_dominates_every_row():
 def test_simulate_shape_and_columns():
     frame = simulate(SimulationConfig(n_accounts=5, days=2, seed=0))
     assert set(frame.columns) == {
+        "account_id", "recorded_at", "trust_level", "score", "flood_count", "fragility",
+    }
