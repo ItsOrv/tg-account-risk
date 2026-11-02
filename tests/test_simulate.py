@@ -31,3 +31,5 @@ def test_simulate_shape_and_columns():
     assert frame["account_id"].nunique() == 5
     assert len(frame) == 5 * 2 * 24
 
+
+def test_simulate_is_deterministic_for_a_seed():
