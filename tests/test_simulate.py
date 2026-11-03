@@ -38,3 +38,5 @@ def test_simulate_is_deterministic_for_a_seed():
     assert left.equals(right)
 
 
+def test_different_seeds_diverge():
+    left = simulate(SimulationConfig(n_accounts=4, days=2, seed=1))
