@@ -36,3 +36,5 @@ def test_simulate_is_deterministic_for_a_seed():
     left = simulate(SimulationConfig(n_accounts=4, days=2, seed=7))
     right = simulate(SimulationConfig(n_accounts=4, days=2, seed=7))
     assert left.equals(right)
+
+
