@@ -43,3 +43,5 @@ def test_different_seeds_diverge():
     right = simulate(SimulationConfig(n_accounts=4, days=2, seed=2))
     assert not left["score"].equals(right["score"])
 
+
+def test_flood_counter_never_decreases():
