@@ -50,3 +50,5 @@ def test_flood_counter_never_decreases():
         assert group["flood_count"].is_monotonic_increasing
 
 
+def test_scores_track_their_trust_level():
+    frame = simulate(SimulationConfig(n_accounts=60, days=20, seed=4, risk_multiplier=80))
