@@ -48,3 +48,5 @@ def test_flood_counter_never_decreases():
     frame = simulate(SimulationConfig(n_accounts=10, days=5, seed=3, risk_multiplier=50))
     for _, group in frame.groupby("account_id"):
         assert group["flood_count"].is_monotonic_increasing
+
+
