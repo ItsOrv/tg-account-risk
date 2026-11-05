@@ -55,3 +55,5 @@ def test_scores_track_their_trust_level():
     means = frame.groupby("trust_level", observed=True)["score"].mean()
 
     for level in means.index:
+        expected = SCORE_STATS[str(level)][0]
+        assert abs(means[level] - expected) < 3, f"{level} drifted from the observed mean"
