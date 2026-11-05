@@ -59,3 +59,6 @@ def test_scores_track_their_trust_level():
         assert abs(means[level] - expected) < 3, f"{level} drifted from the observed mean"
 
 
+def test_risk_multiplier_increases_degradation():
+    low = simulate(SimulationConfig(n_accounts=60, days=20, seed=5, risk_multiplier=1))
+    high = simulate(SimulationConfig(n_accounts=60, days=20, seed=5, risk_multiplier=100))
