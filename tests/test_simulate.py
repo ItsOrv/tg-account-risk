@@ -52,3 +52,6 @@ def test_flood_counter_never_decreases():
 
 def test_scores_track_their_trust_level():
     frame = simulate(SimulationConfig(n_accounts=60, days=20, seed=4, risk_multiplier=80))
+    means = frame.groupby("trust_level", observed=True)["score"].mean()
+
+    for level in means.index:
