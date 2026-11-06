@@ -69,3 +69,5 @@ def test_risk_multiplier_increases_degradation():
 
 def test_scores_stay_in_range():
     frame = simulate(SimulationConfig(n_accounts=20, days=5, seed=6, risk_multiplier=40))
+    assert frame["score"].between(0, 100).all()
+
