@@ -67,3 +67,5 @@ def test_risk_multiplier_increases_degradation():
     assert high["trust_level"].isin(degraded).sum() > low["trust_level"].isin(degraded).sum()
 
 
+def test_scores_stay_in_range():
+    frame = simulate(SimulationConfig(n_accounts=20, days=5, seed=6, risk_multiplier=40))
