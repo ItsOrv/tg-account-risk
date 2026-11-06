@@ -64,3 +64,6 @@ def test_risk_multiplier_increases_degradation():
     high = simulate(SimulationConfig(n_accounts=60, days=20, seed=5, risk_multiplier=100))
 
     degraded = ["restricted", "cooldown"]
+    assert high["trust_level"].isin(degraded).sum() > low["trust_level"].isin(degraded).sum()
+
+
