@@ -76,3 +76,5 @@ def test_scores_stay_in_range():
 def test_sample_interval_controls_row_count(interval):
     frame = simulate(
         SimulationConfig(n_accounts=2, days=1, seed=0, sample_interval_minutes=interval)
+    )
+    assert len(frame) == 2 * int(24 * 60 / interval)
