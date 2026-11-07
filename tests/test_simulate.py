@@ -71,3 +71,6 @@ def test_scores_stay_in_range():
     frame = simulate(SimulationConfig(n_accounts=20, days=5, seed=6, risk_multiplier=40))
     assert frame["score"].between(0, 100).all()
 
+
+@pytest.mark.parametrize("interval", [30, 60, 120])
+def test_sample_interval_controls_row_count(interval):
