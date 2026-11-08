@@ -3,3 +3,6 @@
 The pipeline is held fixed and the event rate is swept. If average precision
 stays flat at the baseline until some number of positives and only then pulls
 away, that number is the answer, and it tells you whether the telemetry you
+actually have is worth modelling.
+"""
+from __future__ import annotations
