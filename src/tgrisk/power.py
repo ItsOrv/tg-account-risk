@@ -6,3 +6,5 @@ away, that number is the answer, and it tells you whether the telemetry you
 actually have is worth modelling.
 """
 from __future__ import annotations
+
+from dataclasses import dataclass
