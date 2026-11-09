@@ -15,3 +15,6 @@ import pandas as pd
 from .evaluate import evaluate
 from .features import WindowSpec, build_dataset
 from .model import account_split, build_model, score_baseline
+from .simulate import SimulationConfig, simulate
+
+
