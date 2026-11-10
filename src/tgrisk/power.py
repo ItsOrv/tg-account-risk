@@ -20,3 +20,5 @@ from .simulate import SimulationConfig, simulate
 
 @dataclass
 class PowerPoint:
+    risk_multiplier: float
+    n_accounts: int
