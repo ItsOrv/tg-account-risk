@@ -25,3 +25,5 @@ class PowerPoint:
     n_positive: int
     model_ap: float
     baseline_ap: float
+    ratio: float
+
