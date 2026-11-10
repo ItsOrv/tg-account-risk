@@ -18,3 +18,5 @@ from .model import account_split, build_model, score_baseline
 from .simulate import SimulationConfig, simulate
 
 
+@dataclass
+class PowerPoint:
