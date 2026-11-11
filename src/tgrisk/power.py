@@ -34,3 +34,6 @@ def sweep(
     days: int = 40,
     seeds=(0, 1, 2),
     spec: WindowSpec | None = None,
+) -> pd.DataFrame:
+    spec = spec or WindowSpec()
+    rows = []
