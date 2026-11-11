@@ -30,3 +30,5 @@ class PowerPoint:
 
 def sweep(
     multipliers=(1, 5, 20, 60, 150),
+    n_accounts: int = 600,
+    days: int = 40,
