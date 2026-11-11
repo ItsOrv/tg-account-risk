@@ -32,3 +32,5 @@ def sweep(
     multipliers=(1, 5, 20, 60, 150),
     n_accounts: int = 600,
     days: int = 40,
+    seeds=(0, 1, 2),
+    spec: WindowSpec | None = None,
