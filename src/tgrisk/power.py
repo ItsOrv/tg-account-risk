@@ -27,3 +27,6 @@ class PowerPoint:
     baseline_ap: float
     ratio: float
 
+
+def sweep(
+    multipliers=(1, 5, 20, 60, 150),
