@@ -37,3 +37,5 @@ def sweep(
 ) -> pd.DataFrame:
     spec = spec or WindowSpec()
     rows = []
+
+    for multiplier in multipliers:
