@@ -39,3 +39,6 @@ def sweep(
     rows = []
 
     for multiplier in multipliers:
+        for seed in seeds:
+            frame = simulate(
+                SimulationConfig(
