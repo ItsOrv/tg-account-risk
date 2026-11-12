@@ -44,3 +44,5 @@ def sweep(
                 SimulationConfig(
                     n_accounts=n_accounts, days=days, seed=seed,
                     risk_multiplier=float(multiplier),
+                )
+            )
