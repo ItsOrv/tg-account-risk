@@ -42,3 +42,5 @@ def sweep(
         for seed in seeds:
             frame = simulate(
                 SimulationConfig(
+                    n_accounts=n_accounts, days=days, seed=seed,
+                    risk_multiplier=float(multiplier),
