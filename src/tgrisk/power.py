@@ -49,3 +49,5 @@ def sweep(
             try:
                 dataset = build_dataset(frame, spec)
                 split = account_split(dataset, seed=seed)
+            except ValueError:
+                # Not a single positive survived the split at this rate.
