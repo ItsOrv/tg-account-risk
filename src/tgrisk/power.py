@@ -51,3 +51,6 @@ def sweep(
                 split = account_split(dataset, seed=seed)
             except ValueError:
                 # Not a single positive survived the split at this rate.
+                continue
+
+            x_train, y_train, x_test, y_test = split.matrices()
