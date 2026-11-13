@@ -46,3 +46,6 @@ def sweep(
                     risk_multiplier=float(multiplier),
                 )
             )
+            try:
+                dataset = build_dataset(frame, spec)
+                split = account_split(dataset, seed=seed)
