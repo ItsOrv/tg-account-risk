@@ -58,3 +58,6 @@ def sweep(
             model.fit(x_train, y_train)
 
             model_metrics = evaluate(y_test, model.predict_proba(x_test)[:, 1], seed=seed)
+            baseline_metrics = evaluate(y_test, score_baseline(split.test), seed=seed)
+
+            rows.append(
