@@ -61,3 +61,5 @@ def sweep(
             baseline_metrics = evaluate(y_test, score_baseline(split.test), seed=seed)
 
             rows.append(
+                PowerPoint(
+                    risk_multiplier=float(multiplier),
