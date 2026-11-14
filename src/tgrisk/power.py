@@ -56,3 +56,5 @@ def sweep(
             x_train, y_train, x_test, y_test = split.matrices()
             model = build_model(seed=seed)
             model.fit(x_train, y_train)
+
+            model_metrics = evaluate(y_test, model.predict_proba(x_test)[:, 1], seed=seed)
