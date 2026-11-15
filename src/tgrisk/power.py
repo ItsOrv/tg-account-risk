@@ -70,3 +70,6 @@ def sweep(
                     ratio=model_metrics.average_precision / baseline_metrics.average_precision
                     if baseline_metrics.average_precision > 0 else float("nan"),
                 ).__dict__
+            )
+
+    if not rows:
