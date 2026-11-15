@@ -68,3 +68,5 @@ def sweep(
                     model_ap=model_metrics.average_precision,
                     baseline_ap=baseline_metrics.average_precision,
                     ratio=model_metrics.average_precision / baseline_metrics.average_precision
+                    if baseline_metrics.average_precision > 0 else float("nan"),
+                ).__dict__
