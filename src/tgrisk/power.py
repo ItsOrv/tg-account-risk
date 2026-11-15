@@ -66,3 +66,5 @@ def sweep(
                     n_accounts=n_accounts,
                     n_positive=model_metrics.n_positive,
                     model_ap=model_metrics.average_precision,
+                    baseline_ap=baseline_metrics.average_precision,
+                    ratio=model_metrics.average_precision / baseline_metrics.average_precision
