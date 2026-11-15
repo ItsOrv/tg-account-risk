@@ -63,3 +63,6 @@ def sweep(
             rows.append(
                 PowerPoint(
                     risk_multiplier=float(multiplier),
+                    n_accounts=n_accounts,
+                    n_positive=model_metrics.n_positive,
+                    model_ap=model_metrics.average_precision,
