@@ -78,3 +78,5 @@ def sweep(
 
 
 def summarise(frame: pd.DataFrame) -> pd.DataFrame:
+    return (
+        frame.groupby("risk_multiplier")
