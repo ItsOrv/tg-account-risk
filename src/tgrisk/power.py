@@ -75,3 +75,6 @@ def sweep(
     if not rows:
         raise ValueError("every configuration produced zero positives")
     return pd.DataFrame(rows)
+
+
+def summarise(frame: pd.DataFrame) -> pd.DataFrame:
