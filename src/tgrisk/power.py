@@ -85,3 +85,5 @@ def summarise(frame: pd.DataFrame) -> pd.DataFrame:
             model_ap=("model_ap", "mean"),
             baseline_ap=("baseline_ap", "mean"),
             ratio=("ratio", "mean"),
+            runs=("model_ap", "size"),
+        )
