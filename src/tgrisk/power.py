@@ -82,3 +82,6 @@ def summarise(frame: pd.DataFrame) -> pd.DataFrame:
         frame.groupby("risk_multiplier")
         .agg(
             positives=("n_positive", "mean"),
+            model_ap=("model_ap", "mean"),
+            baseline_ap=("baseline_ap", "mean"),
+            ratio=("ratio", "mean"),
