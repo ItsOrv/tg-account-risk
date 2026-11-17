@@ -87,3 +87,5 @@ def summarise(frame: pd.DataFrame) -> pd.DataFrame:
             ratio=("ratio", "mean"),
             runs=("model_ap", "size"),
         )
+        .reset_index()
+    )
