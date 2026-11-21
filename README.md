@@ -8,3 +8,5 @@ there are not enough degradations to build an operationally useful model. This
 repo is the work that establishes that, and the sweep that says how much data
 you would need.
 
+I run a pool of ~160 accounts behind a platform of mine. Every account is
+sampled for a health score and a trust level. Losing an account costs real
