@@ -13,3 +13,5 @@ sampled for a health score and a trust level. Losing an account costs real
 money, so an early-warning signal would be worth having. I wanted to know
 whether the telemetry supports one before writing a job to act on it.
 
+## What is in here
+
