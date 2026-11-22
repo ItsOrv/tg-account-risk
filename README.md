@@ -15,3 +15,6 @@ whether the telemetry supports one before writing a job to act on it.
 
 ## What is in here
 
+```
+tgrisk simulate   generate telemetry with known ground truth
+tgrisk build      turn samples into labelled windows
