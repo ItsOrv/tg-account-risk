@@ -18,3 +18,5 @@ whether the telemetry supports one before writing a job to act on it.
 ```
 tgrisk simulate   generate telemetry with known ground truth
 tgrisk build      turn samples into labelled windows
+tgrisk train      fit, and compare against a threshold baseline
+tgrisk power      sweep the event rate to find the detection floor
