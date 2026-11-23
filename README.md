@@ -27,3 +27,5 @@ tgrisk power      sweep the event rate to find the detection floor
 **Data.** 155 accounts sampled every 5 minutes for 40 days: 1.27M rows, a health
 score, and a trust level in `trusted / cautious / restricted / cooldown`.
 
+Rather than publish operational telemetry, the simulator is parameterised from
+it. The transition counts, dwell times, and per-level score distributions in
