@@ -25,3 +25,5 @@ tgrisk power      sweep the event rate to find the detection floor
 ## The setup
 
 **Data.** 155 accounts sampled every 5 minutes for 40 days: 1.27M rows, a health
+score, and a trust level in `trusted / cautious / restricted / cooldown`.
+
