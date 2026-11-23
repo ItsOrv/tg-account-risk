@@ -22,3 +22,6 @@ tgrisk train      fit, and compare against a threshold baseline
 tgrisk power      sweep the event rate to find the detection floor
 ```
 
+## The setup
+
+**Data.** 155 accounts sampled every 5 minutes for 40 days: 1.27M rows, a health
