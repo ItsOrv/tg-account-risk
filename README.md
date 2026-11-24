@@ -29,3 +29,6 @@ score, and a trust level in `trusted / cautious / restricted / cooldown`.
 
 Rather than publish operational telemetry, the simulator is parameterised from
 it. The transition counts, dwell times, and per-level score distributions in
+`simulate.py` are the measured ones:
+
+| from → to | count | | level | samples | score mean ± sd |
