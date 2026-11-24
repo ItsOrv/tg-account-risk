@@ -32,3 +32,5 @@ it. The transition counts, dwell times, and per-level score distributions in
 `simulate.py` are the measured ones:
 
 | from → to | count | | level | samples | score mean ± sd |
+|---|---|---|---|---|---|
+| trusted → cautious | 49 | | trusted | 265,322 | 84.8 ± 4.0 |
