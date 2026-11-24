@@ -34,3 +34,6 @@ it. The transition counts, dwell times, and per-level score distributions in
 | from → to | count | | level | samples | score mean ± sd |
 |---|---|---|---|---|---|
 | trusted → cautious | 49 | | trusted | 265,322 | 84.8 ± 4.0 |
+| cautious → trusted | 109 | | cautious | 1,003,233 | 70.3 ± 4.0 |
+| cautious → restricted | 9 | | restricted | 5,644 | 46.8 ± 8.1 |
+| restricted → cooldown | 7 | | cooldown | 430 | 38.8 ± 0.4 |
