@@ -39,3 +39,5 @@ it. The transition counts, dwell times, and per-level score distributions in
 | restricted → cooldown | 7 | | cooldown | 430 | 38.8 ± 0.4 |
 
 Degradations are rare, so the chain is advanced by sampling holding times
+instead of stepping through 20 million samples that almost always stay put.
+
