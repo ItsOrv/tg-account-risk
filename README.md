@@ -44,3 +44,5 @@ instead of stepping through 20 million samples that almost always stay put.
 **Task.** At each decision point, using only data up to that moment, will this
 account enter `restricted` or `cooldown` in the next 24 hours? Windows are
 emitted only while the account is healthy — scoring already-restricted accounts
+inflates every metric and answers nothing.
+
