@@ -37,3 +37,5 @@ it. The transition counts, dwell times, and per-level score distributions in
 | cautious → trusted | 109 | | cautious | 1,003,233 | 70.3 ± 4.0 |
 | cautious → restricted | 9 | | restricted | 5,644 | 46.8 ± 8.1 |
 | restricted → cooldown | 7 | | cooldown | 430 | 38.8 ± 0.4 |
+
+Degradations are rare, so the chain is advanced by sampling holding times
