@@ -48,3 +48,6 @@ inflates every metric and answers nothing.
 
 **Baseline.** Rank by the most recent health score. A model that cannot beat one
 `ORDER BY` is not worth deploying.
+
+**Splits.** Both are reported. `time` trains on the past and scores the future,
+which is how it would run. `account` holds out whole accounts, which catches a
