@@ -46,3 +46,5 @@ account enter `restricted` or `cooldown` in the next 24 hours? Windows are
 emitted only while the account is healthy — scoring already-restricted accounts
 inflates every metric and answers nothing.
 
+**Baseline.** Rank by the most recent health score. A model that cannot beat one
+`ORDER BY` is not worth deploying.
