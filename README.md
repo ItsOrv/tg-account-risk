@@ -53,3 +53,6 @@ inflates every metric and answers nothing.
 which is how it would run. `account` holds out whole accounts, which catches a
 model that memorised which account is fragile instead of learning what
 degradation looks like.
+
+## Results
+
