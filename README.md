@@ -60,3 +60,6 @@ degradation looks like.
 
 | event rate | positives | model AP | baseline AP | model / baseline |
 |---|---|---|---|---|
+| observed | 63 | 0.0097 | 0.0038 | 2.25× |
+| 20× | 910 | 0.0793 | 0.0514 | 1.54× |
+| 100× | 1894 | 0.2526 | 0.1712 | 1.48× |
