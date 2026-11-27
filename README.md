@@ -58,3 +58,5 @@ degradation looks like.
 
 `tgrisk power --multipliers 1 20 100 --accounts 400 --days 40 --repeats 2`
 
+| event rate | positives | model AP | baseline AP | model / baseline |
+|---|---|---|---|---|
