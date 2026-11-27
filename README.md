@@ -56,3 +56,5 @@ degradation looks like.
 
 ## Results
 
+`tgrisk power --multipliers 1 20 100 --accounts 400 --days 40 --repeats 2`
+
