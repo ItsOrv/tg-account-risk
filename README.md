@@ -65,3 +65,5 @@ degradation looks like.
 | 100× | 1894 | 0.2526 | 0.1712 | 1.48× |
 
 Two things worth reading off this:
+
+**The pipeline is sound.** At every rate the model beats the baseline, and
