@@ -67,3 +67,6 @@ degradation looks like.
 Two things worth reading off this:
 
 **The pipeline is sound.** At every rate the model beats the baseline, and
+average precision climbs with the number of positives in the way it should. The
+features and splits are not broken.
+
