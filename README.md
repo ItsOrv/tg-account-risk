@@ -70,3 +70,5 @@ Two things worth reading off this:
 average precision climbs with the number of positives in the way it should. The
 features and splits are not broken.
 
+**The data is not enough.** At the observed rate, average precision is 0.0097 —
+about 1 in 100 flagged accounts is a real catch. The bootstrap interval is wide
