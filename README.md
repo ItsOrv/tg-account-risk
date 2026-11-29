@@ -77,3 +77,5 @@ events before the model is worth wiring into an operator queue; a 155-account
 pool produced 23 in 40 days.
 
 ## What actually carries the signal
+
+A first pass used only the recent 48-hour window: score level, slope, drop,
