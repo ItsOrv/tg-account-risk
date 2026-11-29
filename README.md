@@ -75,3 +75,5 @@ about 1 in 100 flagged accounts is a real catch. The bootstrap interval is wide
 enough to swallow the difference. You need something like 900 degradation
 events before the model is worth wiring into an operator queue; a 155-account
 pool produced 23 in 40 days.
+
+## What actually carries the signal
