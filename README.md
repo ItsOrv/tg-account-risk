@@ -89,3 +89,5 @@ accounts is not how they look right now but how restless they have been. An
 account that keeps flapping between `trusted` and `cautious` leaves a healthy
 state more often, and eventually one of those exits lands somewhere bad.
 
+That is also the honest limit of the finding: the simulator encodes per-account
+fragility as a latent variable, so the model recovering it is a check that the
