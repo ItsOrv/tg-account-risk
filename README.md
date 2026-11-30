@@ -86,3 +86,6 @@ same whether or not a jump is coming.
 Adding whole-history features helped: how many trust transitions the account has
 made since it entered the pool, and its transition rate per hour. What separates
 accounts is not how they look right now but how restless they have been. An
+account that keeps flapping between `trusted` and `cautious` leaves a healthy
+state more often, and eventually one of those exits lands somewhere bad.
+
