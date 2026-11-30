@@ -82,3 +82,5 @@ A first pass used only the recent 48-hour window: score level, slope, drop,
 flood delta. It did not beat the baseline at all (AP 0.0044 vs 0.0050). That is
 the correct result for a near-memoryless process — the last two days look the
 same whether or not a jump is coming.
+
+Adding whole-history features helped: how many trust transitions the account has
