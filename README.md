@@ -91,3 +91,6 @@ state more often, and eventually one of those exits lands somewhere bad.
 
 That is also the honest limit of the finding: the simulator encodes per-account
 fragility as a latent variable, so the model recovering it is a check that the
+pipeline works, not independent evidence that real accounts behave this way.
+
+## Running it
