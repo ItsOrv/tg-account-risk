@@ -98,3 +98,6 @@ pipeline works, not independent evidence that real accounts behave this way.
 ```bash
 pip install -e .
 
+tgrisk simulate --accounts 800 --days 40 --out samples.parquet
+tgrisk build --samples samples.parquet --out dataset.parquet
+tgrisk train --dataset dataset.parquet
