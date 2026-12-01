@@ -96,3 +96,5 @@ pipeline works, not independent evidence that real accounts behave this way.
 ## Running it
 
 ```bash
+pip install -e .
+
