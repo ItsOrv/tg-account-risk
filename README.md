@@ -103,3 +103,5 @@ tgrisk build --samples samples.parquet --out dataset.parquet
 tgrisk train --dataset dataset.parquet
 ```
 
+Tests:
+
