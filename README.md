@@ -108,3 +108,5 @@ Tests:
 ```bash
 pytest
 ```
+
+## Licence
