@@ -105,3 +105,6 @@ tgrisk train --dataset dataset.parquet
 
 Tests:
 
+```bash
+pytest
+```
