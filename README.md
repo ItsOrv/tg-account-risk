@@ -110,3 +110,5 @@ pytest
 ```
 
 ## Licence
+
+MIT.
